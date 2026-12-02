@@ -1,0 +1,114 @@
+# OSB Shell I18N catalog — pt-BR
+# Format: key = value
+# Keys: lowercase dotted, shell.* namespace owned by OSB
+# Placeholders: {0} for positional substitution
+
+# Login / session
+shell.login.prompt = login: 
+shell.password.prompt = Senha: 
+shell.login.incorrect = Login incorreto
+shell.bye = tchau
+
+# Command errors
+shell.cmd.unknown = Comando ou nome de arquivo inválido.
+shell.cmd.usage = Uso: {0}
+shell.error.path_not_found = Caminho não encontrado
+shell.error.file_not_found = Arquivo não encontrado
+shell.error.permission_denied = Permissão negada
+shell.error.empty = Vazio.
+shell.error.generic = Erro
+
+# Environment
+shell.env.not_defined = Variável de ambiente não definida.
+shell.env.cannot_set = Não é possível definir: somente leitura ou memória insuficiente.
+
+# History
+shell.history.no_entry = Nenhuma entrada do histórico.
+
+# SUDO
+shell.sudo.password = Senha: 
+shell.sudo.aborted = SUDO: abortado
+shell.sudo.password_incorrect = SUDO: senha incorreta
+shell.sudo.not_sudoer = Usuário não está no arquivo sudoers.
+shell.sudo.cannot_run = SUDO: não foi possível executar o comando
+shell.sudo.usage = Uso: SUDO <comando>
+
+# CONFIG
+shell.config.effective_language = Idioma efetivo: {0}
+shell.config.source = Fonte: {0}
+shell.config.invalid_language = Idioma inválido. Use EN-US ou PT-BR.
+shell.config.no_user = Nenhum usuário conectado.
+shell.config.persist_failed_user = Falha ao persistir configuração do usuário.
+shell.config.persist_failed_global = Falha ao persistir configuração global.
+shell.config.user_set = Idioma do usuário definido como {0}
+shell.config.global_set = Idioma global definido como {0}
+shell.config.global_not_configured = Idioma global: não configurado (EN-US integrado)
+shell.config.source_builtin = Fonte: padrão integrado
+shell.config.source_user = Fonte: configuração do usuário
+shell.config.source_global = Fonte: configuração global
+
+# CONFIG help
+shell.config.unknown_option = Opção CONFIG desconhecida. Use CONFIG /I18N [EN-US|PT-BR].
+shell.help.config.list = [listar configuração efetiva]
+shell.help.config.i18n_show = [mostrar idioma efetivo e fonte]
+shell.help.config.i18n_en = [definir idioma do usuário para inglês]
+shell.help.config.i18n_pt = [definir idioma do usuário para português brasileiro]
+shell.help.config.sudo_list = [listar configuração global]
+shell.help.config.sudo_i18n_show = [mostrar idioma global e fonte]
+shell.help.config.sudo_i18n_en = [definir idioma global para inglês]
+shell.help.config.sudo_i18n_pt = [definir idioma global para português brasileiro]
+shell.help.cmd_suffix = [mostrar esta ajuda]
+
+# HELP
+shell.help.no_help = Sem ajuda para {0}
+shell.help.commands_header = Comandos do shell OSB:
+shell.help.cmd_suffix = [mostrar esta ajuda]
+
+# Help descriptions (command syntax stays in English; description translated)
+shell.help.ver_main = [mostrar informações da versão OSB]
+shell.help.ver_o = [mostrar versão do kernel]
+shell.help.ver_s = [mostrar versão do shell]
+shell.help.ver_a = [mostrar informações sobre]
+shell.help.cls = [limpar a tela]
+shell.help.mem = [mostrar informações de memória]
+shell.help.time = [mostrar tempo de atividade]
+shell.help.date = [mostrar data e hora atuais]
+shell.help.ticks = [mostrar contagem de ticks]
+shell.help.sleep = [dormir por N segundos]
+shell.help.echo = [imprimir texto]
+shell.help.set = [obter/definir ambiente]
+shell.help.dir = [listar conteúdo do diretório]
+shell.help.dir_w = [formato amplo]
+shell.help.cd = [alterar diretório]
+shell.help.pwd = [imprimir diretório de trabalho]
+shell.help.type = [exibir conteúdo do arquivo]
+shell.help.size = [mostrar tamanho do arquivo]
+shell.help.md = [criar diretório]
+shell.help.rd = [remover diretório]
+shell.help.del = [excluir arquivo]
+shell.help.ren = [renomear arquivo]
+shell.help.copy = [copiar arquivo]
+shell.help.ln = [criar link]
+shell.help.ln_s = [criar link simbólico]
+shell.help.trash = [gerenciar lixeira]
+shell.help.reboot = [reiniciar o sistema]
+shell.help.user = [adicionar/alterar/excluir usuário, sudo/unsudo]
+shell.help.chown = [alterar proprietário do arquivo, apenas root]
+shell.help.chmod = [alterar modo do arquivo, proprietário ou root]
+shell.help.task = [listar tarefas ou executar em segundo plano]
+shell.help.kill = [terminar um processo]
+shell.help.wait = [esperar por um processo]
+shell.help.tab = [definir processo em primeiro plano]
+shell.help.spawn = [executar um programa externo]
+shell.help.whoami = [mostrar nome do usuário atual]
+shell.help.login = [fazer login como usuário]
+shell.help.logout = [fazer logout do usuário atual]
+shell.help.sudo = [executar comando como root]
+shell.help.history = [listar histórico de comandos]
+shell.help.history_n = [mostrar últimas n entradas]
+shell.help.help = [mostrar ajuda do comando]
+shell.help.exit = [sair do shell]
+shell.help.clear = [limpar a tela]
+shell.help.move = [renomear arquivo]
+shell.help.cp = [copiar arquivo]
+shell.help.ps = [listar tarefas]

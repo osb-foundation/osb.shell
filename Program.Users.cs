@@ -99,9 +99,8 @@ namespace Osb.Shell.Userspace
                 Narrow(line + argS, nbuf, argL);
                 Narrow(line + ps, pbuf, plen);
                 int rc = Syscall.UserOpAdd(nbuf, argL, pbuf, plen);
-                if (rc == 0) Syscall.PrintString("OK\r\n");
-                else if (rc == -3) Syscall.PrintString("Permission denied\r\n");
-                else Syscall.PrintString("Cannot add user\r\n");
+                if (rc == -3) Syscall.PrintString("Permission denied\r\n");
+                else if (rc != 0) Syscall.PrintString("Cannot add user\r\n");
                 return;
             }
             if (FlagEq(flag, fn, "/CHANGE"))
@@ -145,11 +144,10 @@ namespace Osb.Shell.Userspace
                         flags = 1;
                 }
                 int rc = Syscall.UserOpDel(nbuf, argL, flags);
-                if (rc == 0) Syscall.PrintString("OK\r\n");
-                else if (rc == -3) Syscall.PrintString("Permission denied\r\n");
+                if (rc == -3) Syscall.PrintString("Permission denied\r\n");
                 else if (rc == -4) Syscall.PrintString("No such user\r\n");
                 else if (rc == -5) Syscall.PrintString("Cannot delete root\r\n");
-                else Syscall.PrintString("Error\r\n");
+                else if (rc != 0) Syscall.PrintString("Error\r\n");
                 return;
             }
             if (FlagEq(flag, fn, "/SUDO"))
@@ -158,10 +156,9 @@ namespace Osb.Shell.Userspace
                 var nbuf = stackalloc byte[260];
                 Narrow(line + argS, nbuf, argL);
                 int rc = Syscall.UserOpSudo(nbuf, argL);
-                if (rc == 0) Syscall.PrintString("OK\r\n");
-                else if (rc == -3) Syscall.PrintString("Permission denied\r\n");
+                if (rc == -3) Syscall.PrintString("Permission denied\r\n");
                 else if (rc == -4) Syscall.PrintString("No such user\r\n");
-                else Syscall.PrintString("Error\r\n");
+                else if (rc != 0) Syscall.PrintString("Error\r\n");
                 return;
             }
             if (FlagEq(flag, fn, "/UNSUDO"))
@@ -170,10 +167,9 @@ namespace Osb.Shell.Userspace
                 var nbuf = stackalloc byte[260];
                 Narrow(line + argS, nbuf, argL);
                 int rc = Syscall.UserOpUnsudo(nbuf, argL);
-                if (rc == 0) Syscall.PrintString("OK\r\n");
-                else if (rc == -3) Syscall.PrintString("Permission denied\r\n");
+                if (rc == -3) Syscall.PrintString("Permission denied\r\n");
                 else if (rc == -4) Syscall.PrintString("No such user\r\n");
-                else Syscall.PrintString("Error\r\n");
+                else if (rc != 0) Syscall.PrintString("Error\r\n");
                 return;
             }
             if (FlagEq(flag, fn, "/?"))
@@ -254,9 +250,8 @@ namespace Osb.Shell.Userspace
             var pbuf = stackalloc byte[260];
             Narrow(line + ps, pbuf, pl);
             int rc = Syscall.Chown(pbuf, pl, (uint)uid);
-            if (rc == 0) Syscall.PrintString("OK\r\n");
-            else if (rc == -3) Syscall.PrintString("Permission denied\r\n");
-            else Syscall.PrintString("Path not found\r\n");
+            if (rc == -3) Syscall.PrintString("Permission denied\r\n");
+            else if (rc != 0) Syscall.PrintString("Path not found\r\n");
         }
 
         private static void DoChmod(char* line, int len)
@@ -295,9 +290,8 @@ namespace Osb.Shell.Userspace
             var pbuf = stackalloc byte[260];
             Narrow(line + ps, pbuf, pl);
             int rc = Syscall.Chmod(pbuf, pl, bits);
-            if (rc == 0) Syscall.PrintString("OK\r\n");
-            else if (rc == -3) Syscall.PrintString("Operation not permitted\r\n");
-            else Syscall.PrintString("Path not found\r\n");
+            if (rc == -3) Syscall.PrintString("Operation not permitted\r\n");
+            else if (rc != 0) Syscall.PrintString("Path not found\r\n");
         }
     }
 }

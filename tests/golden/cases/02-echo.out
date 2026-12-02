@@ -1,11 +1,11 @@
 login: root
 
-root@OSB A:\OSB\ROOT>
+[@]
 
-root@OSB A:\OSB\ROOT>ECHO hello world
+[@]ECHO hello world
 hello world
-root@OSB A:\OSB\ROOT>
-root@OSB A:\OSB\ROOT>ECHO
+[@]
+[@]ECHO
 
-root@OSB A:\OSB\ROOT>
-root@OSB A:\OSB\ROOT>
+[@]
+[@]

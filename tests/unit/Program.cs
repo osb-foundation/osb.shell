@@ -74,18 +74,24 @@ namespace Osb.Shell.Unit
         // line (null on Ctrl+C) and sets code to Read's return value.
         public static string ReadLine(int[] input, out int code)
         {
+            return ReadLine(input, "OSB> ", out code);
+        }
+
+        // Run one line through LineEditor with an explicit prompt. Returns the
+        // line (null on Ctrl+C) and sets code to Read's return value.
+        public static string ReadLine(int[] input, string prompt, out int code)
+        {
             Syscall.Console.Clear();
             Syscall.SetInput(input);
             unsafe
             {
                 char* buf = stackalloc char[256];
-                char* prompt = stackalloc char[5];
-                prompt[0] = 'O';
-                prompt[1] = 'S';
-                prompt[2] = 'B';
-                prompt[3] = '>';
-                prompt[4] = ' ';
-                int len = LineEditor.Read(prompt, 5, buf, 256, true, true);
+                char* p = stackalloc char[prompt.Length];
+                fixed (char* s = prompt)
+                {
+                    for (int k = 0; k < prompt.Length; k++) p[k] = s[k];
+                }
+                int len = LineEditor.Read(p, prompt.Length, buf, 256, true, true);
                 code = len;
                 return len < 0 ? null : new string(buf, 0, len);
             }

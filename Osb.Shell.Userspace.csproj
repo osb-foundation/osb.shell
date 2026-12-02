@@ -39,10 +39,13 @@
     <Compile Include="LineEditor.cs" />
     <Compile Include="History.cs" />
     <Compile Include="Commands.cs" />
+    <Compile Include="ConfigCommands.cs" />
+    <Compile Include="ConfigPersistence.cs" />
     <Compile Include="HelpText.cs" />
     <Compile Include="Session.cs" />
     <Compile Include="Login.cs" />
     <Compile Include="Completion.cs" />
+    <Compile Include="I18nCatalog.cs" />
   </ItemGroup>
 
   <!-- Fail with a clear message when a sibling repo is missing (A10). -->

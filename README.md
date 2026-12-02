@@ -67,6 +67,22 @@ tests/golden/capture.sh <legacy-iso>   # regenerate goldens from a legacy build
 
 This is part of the [OSB](https://github.com/osb-foundation) - Operating System Basic project, a DOS-like operating system built from scratch.
 
+## Prompt
+
+The shell's canonical prompt is `[@]` — "At OSB". `@` stands for the English word "at" and the square brackets were chosen for their visual appearance; the prompt is exactly `[@]`. A blinking cursor shown after it (e.g. `[@] _`) is only a textual representation of the cursor and is not part of the prompt.
+
+Each input line is preceded on the line above by the current working directory (e.g. `A:\OSB`), obtained from the kernel via `GetCwd`. The directory line is re-rendered before every input line, so it stays current after command execution, empty input, and directory changes (`CD`, `LOGIN`, `LOGOUT`).
+
+The prompt itself is rendered as `[@] ` — the canonical `[@]` marker followed by one actual space that separates the prompt from the user's input position (e.g. `[@] DIR`). The cursor is rendered independently of the prompt text by the line editor (`LineEditor.Read`): the prompt string contains no cursor placeholder (`_` or otherwise), and the caret is positioned immediately after the separating space according to the editor's redraw model. The prompt is re-rendered before every input line, including after command execution and after empty input.
+
+No user, host, path, or session information is rendered as part of the `[@]` marker itself (the PWD appears only on the line above it), and the prompt is not user-configurable: `[@]` is the product identity of OSB Olorun and must not be replaced by a generic shell prompt.
+
+### Visual spacing and silent success
+
+A single blank line is printed between command cycles, after a command's output (or lack thereof) and before the next PWD/prompt pair. This keeps the terminal easy to scan without accumulating blank lines: Ctrl+C and empty Enter presses do not produce a separator.
+
+Successful action commands that have no meaningful output are silent — they print no generic `OK`/`Done.` confirmation. For example, a successful `CD` changes the directory (reflected by the updated PWD line on the next cycle) and prints nothing. Errors, invalid arguments, failed operations, usage messages, and commands that produce real results (e.g. `DIR`, `PWD`, `WHOAMI`) continue to print their output as usual.
+
 ## License
 
 MIT License - see [LICENSE](LICENSE) for details.See OSB-ARCHITECTURE.md

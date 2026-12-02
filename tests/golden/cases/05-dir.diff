@@ -1,0 +1,19 @@
+--- /dev/fd/63	2026-12-01 22:15:32.405144223 -0300
++++ /dev/fd/62	2026-12-01 22:15:32.406144363 -0300
+@@ -1,7 +1,12 @@
+-login: root
++login:root
+ 
+-[@]DIR
++A:\OSB\ROOT
++[@] DIR
+ drwxr-xr-x 0 4096 TRASH
+-[@]DIR /W
++
++A:\OSB\ROOT
++[@] DIR /W
+ TRASH 
+-[@]
++
++A:\OSB\ROOT
++[@] 

@@ -23,6 +23,8 @@ namespace Osb.Shell.Unit
             CrlfSwallow();
             Wrap();
             WrapBackspace();
+            CanonicalPrompt();
+            PromptWithSeparatingSpace();
         }
 
         private static void Typing()
@@ -127,6 +129,33 @@ namespace Osb.Shell.Unit
             Program.EqInt(79, code, "wrap-backspace: length");
             Program.Eq(Prompt + s.Substring(0, 75), Syscall.Console.RowText(0), "wrap-backspace: row 0");
             Program.Eq(s.Substring(75, 4), Syscall.Console.RowText(1), "wrap-backspace: row 1");
+        }
+
+        // The canonical prompt "[@]" is followed by one separating space, so
+        // the caret starts ahead of the marker and typed input appears after
+        // the space (e.g. "[@] ABC"). The cursor is tracked independently by
+        // the line editor and is not part of the prompt text.
+        private static void PromptWithSeparatingSpace()
+        {
+            string line = Program.ReadLine(Program.Str("ABC\r"), "[@] ", out int code);
+            Program.Eq("ABC", line, "space prompt: line");
+            Program.EqInt(3, code, "space prompt: length");
+            Program.Eq("[@] ABC", Syscall.Console.RowText(0), "space prompt: screen");
+            Program.EqInt(1, Syscall.Console.Row, "space prompt: row after Enter");
+            Program.EqInt(0, Syscall.Console.Col, "space prompt: col after Enter");
+        }
+
+        // The canonical OSB prompt "[@]" renders like any other prompt: the
+        // marker is on screen, the typed line follows it, and the cursor
+        // (caret) is tracked independently of the prompt text.
+        private static void CanonicalPrompt()
+        {
+            string line = Program.ReadLine(Program.Str("ABC\r"), "[@]", out int code);
+            Program.Eq("ABC", line, "canonical prompt: line");
+            Program.EqInt(3, code, "canonical prompt: length");
+            Program.Eq("[@]ABC", Syscall.Console.RowText(0), "canonical prompt: screen");
+            Program.EqInt(1, Syscall.Console.Row, "canonical prompt: row after Enter");
+            Program.EqInt(0, Syscall.Console.Col, "canonical prompt: col after Enter");
         }
     }
 }

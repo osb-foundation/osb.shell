@@ -1,12 +1,55 @@
---- /dev/fd/63	2026-11-27 15:48:59.020167789 -0300
-+++ /dev/fd/62	2026-11-27 15:48:59.020167789 -0300
-@@ -20,6 +20,9 @@
- root@OSB A:\OSB\ROOT>(:99)
+--- /dev/fd/63	2026-12-01 22:15:36.371697150 -0300
++++ /dev/fd/62	2026-12-01 22:15:36.371697150 -0300
+@@ -1,25 +1,43 @@
+-login: root
++login:root
+ 
+-[@]HISTORY
++A:\OSB\ROOT
++[@] HISTORY
+     1  HISTORY
+-[@]ECHO alpha
++
++A:\OSB\ROOT
++[@] ECHO alpha
+ alpha
+-[@]ECHO beta
++
++A:\OSB\ROOT
++[@] ECHO beta
+ beta
+-[@]HISTORY
++
++A:\OSB\ROOT
++[@] HISTORY
+     1  HISTORY
+     2  ECHO alpha
+     3  ECHO beta
+     4  HISTORY
+-[@](:1)
++
++A:\OSB\ROOT
++[@] (:1)
+ HISTORY
+     1  HISTORY
+     2  ECHO alpha
+     3  ECHO beta
+     4  HISTORY
+-[@](:99)
++
++A:\OSB\ROOT
++[@] (:99)
  No such history entry
- root@OSB A:\OSB\ROOT>HISTORY 2
+-[@]HISTORY 2
++
++A:\OSB\ROOT
++[@] HISTORY 2
 +    1  HISTORY
 +    2  ECHO alpha
 +    3  ECHO beta
      4  HISTORY
      5  HISTORY 2
- root@OSB A:\OSB\ROOT>
+-[@]
++
++A:\OSB\ROOT
++[@] 

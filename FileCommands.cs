@@ -17,8 +17,19 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("MD <dir> [create directory]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("MD <dir>");
+                    fixed (char* key = "shell.help.md")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 13);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
@@ -27,7 +38,15 @@ namespace Osb.Shell.Userspace
             int n = 0;
             for (int k = i; k < len && n < 255; k++) path[n++] = (byte)line[k];
             int r = Syscall.Mkdir(path, n);
-            if (r != 0) Syscall.PrintString("Error\r\n");
+            if (r != 0)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.error.generic")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 14);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+            }
         }
 
         public static void DoRd(char* line, int len)
@@ -39,8 +58,19 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("RD <dir> [remove directory]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("RD <dir>");
+                    fixed (char* key = "shell.help.rd")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 13);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
@@ -49,8 +79,15 @@ namespace Osb.Shell.Userspace
             int n = 0;
             for (int k = i; k < len && n < 255; k++) path[n++] = (byte)line[k];
             int r = Syscall.Rmdir(path, n);
-            if (r != 0) Syscall.PrintString("Error\r\n");
-            else Syscall.PrintString("OK\r\n");
+            if (r != 0)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.error.generic")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 14);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+            }
         }
 
         public static void DoDel(char* line, int len)
@@ -62,12 +99,32 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("DEL <file> [delete file]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("DEL <file>");
+                    fixed (char* key = "shell.help.del")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 15);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
-            if (i >= len) { Syscall.PrintString("Usage: DEL <file>\r\n"); return; }
+            if (i >= len)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.cmd.usage")
+                {
+                    I18nCatalog.PrintKeyFmtStr(effLang, key, 15, "DEL <file>");
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
             // The kernel's delete syscall (0x27) expects "DEL <filename>" —
             // it skips the command-name token before parsing the file path.
             var buf = stackalloc byte[256];
@@ -86,20 +143,49 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("REN old new [rename file]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("REN old new");
+                    fixed (char* key = "shell.help.ren")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 15);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
             int s1 = i;
             while (i < len && line[i] != ' ') i++;
             int l1 = i - s1;
-            if (l1 <= 0) { Syscall.PrintString("Usage: REN old new\r\n"); return; }
+            if (l1 <= 0)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.cmd.usage")
+                {
+                    I18nCatalog.PrintKeyFmtStr(effLang, key, 15, "REN old new");
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
             while (i < len && line[i] == ' ') i++;
             int s2 = i;
             while (i < len && line[i] != ' ') i++;
             int l2 = i - s2;
-            if (l2 <= 0) { Syscall.PrintString("Usage: REN old new\r\n"); return; }
+            if (l2 <= 0)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.cmd.usage")
+                {
+                    I18nCatalog.PrintKeyFmtStr(effLang, key, 15, "REN old new");
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
             var p1 = stackalloc byte[256];
             var p2 = stackalloc byte[256];
             int n1 = 0, n2 = 0;
@@ -117,20 +203,49 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("COPY src dst [copy file]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("COPY src dst");
+                    fixed (char* key = "shell.help.copy")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 14);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
             int s1 = i;
             while (i < len && line[i] != ' ') i++;
             int l1 = i - s1;
-            if (l1 <= 0) { Syscall.PrintString("Usage: COPY src dst\r\n"); return; }
+            if (l1 <= 0)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.cmd.usage")
+                {
+                    I18nCatalog.PrintKeyFmtStr(effLang, key, 15, "COPY src dst");
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
             while (i < len && line[i] == ' ') i++;
             int s2 = i;
             while (i < len && line[i] != ' ') i++;
             int l2 = i - s2;
-            if (l2 <= 0) { Syscall.PrintString("Usage: COPY src dst\r\n"); return; }
+            if (l2 <= 0)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.cmd.usage")
+                {
+                    I18nCatalog.PrintKeyFmtStr(effLang, key, 15, "COPY src dst");
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
             var p1 = stackalloc byte[256];
             var p2 = stackalloc byte[256];
             int n1 = 0, n2 = 0;
@@ -148,9 +263,25 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("LN [/S] <link> <target> [create link]\r\n");
-                    Syscall.PrintString("/S [create symbolic link]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("LN [/S]");
+                    fixed (char* key = "shell.help.ln")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 12);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/S");
+                    fixed (char* key = "shell.help.ln_s")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 23);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
@@ -169,8 +300,19 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("TRASH [/F pattern] [/U name] [manage trash]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("TRASH [/F pattern] [/U name]");
+                    fixed (char* key = "shell.help.trash")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 17);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
@@ -189,8 +331,19 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("PWD [print working directory]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("PWD");
+                    fixed (char* key = "shell.help.pwd")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 14);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
@@ -210,8 +363,19 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("CD [path] [change directory]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("CD [path]");
+                    fixed (char* key = "shell.help.cd")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 15);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
@@ -224,9 +388,14 @@ namespace Osb.Shell.Userspace
             int n = 0;
             for (int k = i; k < len && n < 255; k++) path[n++] = (byte)line[k];
             if (Syscall.ChDir(path, n) != 0)
-                Syscall.PrintString("Path not found\r\n");
-            else
-                Syscall.PrintString("OK\r\n");
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.error.path_not_found")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 24);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+            }
         }
 
         public static void DoSize(char* line, int len)
@@ -238,22 +407,56 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("SIZE <file> [show file size]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("SIZE <file>");
+                    fixed (char* key = "shell.help.size")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 15);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
-            if (i >= len) { Syscall.PrintString("Usage: SIZE <file>\r\n"); return; }
+            if (i >= len)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.cmd.usage")
+                {
+                    I18nCatalog.PrintKeyFmtStr(effLang, key, 15, "SIZE <file>");
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
             var path = stackalloc byte[256];
             int n = 0;
             for (int k = i; k < len && n < 255; k++) path[n++] = (byte)line[k];
             uint ino; ushort mode, uid; ulong size;
             if (!Syscall.ResolvePath(path, n, out ino, out mode, out uid, out size))
             {
-                Syscall.PrintString("File not found\r\n");
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.error.file_not_found")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 20);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
                 return;
             }
-            if ((mode & 0x4000) != 0) { Syscall.PrintString("File not found\r\n"); return; }
+            if ((mode & 0x4000) != 0)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.error.file_not_found")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 20);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
             // print size
             var num = stackalloc char[16];
             int nl = Fmt.U32(num, (uint)size);
@@ -270,20 +473,54 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("TYPE <file> [display file contents]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("TYPE <file>");
+                    fixed (char* key = "shell.help.type")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 17);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
-            if (i >= len) { Syscall.PrintString("Usage: TYPE <file>\r\n"); return; }
+            if (i >= len)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.cmd.usage")
+                {
+                    I18nCatalog.PrintKeyFmtStr(effLang, key, 15, "TYPE <file>");
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
             var path = stackalloc byte[256];
             int n = 0;
             for (int k = i; k < len && n < 255; k++) path[n++] = (byte)line[k];
             int h = Syscall.Open(path, n);
             if (h < 0)
             {
-                if (h == -3) Syscall.PrintString("Permission denied\r\n");
-                else Syscall.PrintString("File not found\r\n");
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                if (h == -3)
+                {
+                    fixed (char* key = "shell.error.permission_denied")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 22);
+                    }
+                }
+                else
+                {
+                    fixed (char* key = "shell.error.file_not_found")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 20);
+                    }
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
                 return;
             }
             var buf = stackalloc byte[512];
@@ -325,9 +562,25 @@ namespace Osb.Shell.Userspace
             }
             if (help)
             {
-                Syscall.PrintString("DIR [path] [/W] [list directory contents]\r\n");
-                Syscall.PrintString("/W [wide format]\r\n");
-                Syscall.PrintString("/? [show this help]\r\n");
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                Syscall.PrintString("DIR [path]");
+                fixed (char* key = "shell.help.dir")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 13);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                Syscall.PrintString("/W");
+                fixed (char* key = "shell.help.dir_w")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 13);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                Syscall.PrintString("/?");
+                fixed (char* key = "shell.help.cmd_suffix")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 16);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
                 return;
             }
             if (pn == 0)
@@ -340,12 +593,22 @@ namespace Osb.Shell.Userspace
             uint ino; ushort mode, uid; ulong size;
             if (!Syscall.ResolvePath(path, pn, out ino, out mode, out uid, out size))
             {
-                Syscall.PrintString("Path not found\r\n");
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.error.path_not_found")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 24);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
                 return;
             }
             if ((mode & 0x4000) == 0)
             {
-                Syscall.PrintString("Path not found\r\n");
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.error.path_not_found")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 24);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
                 return;
             }
             // ensure path ends with separator for child resolution
@@ -399,7 +662,15 @@ namespace Osb.Shell.Userspace
                 }
                 idx++;
             }
-            if (!any && !wide) Syscall.PrintString("Empty.\r\n");
+            if (!any && !wide)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.error.empty")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 12);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+            }
             if (wide) { Syscall.PutChar('\r'); Syscall.PutChar('\n'); }
         }
 

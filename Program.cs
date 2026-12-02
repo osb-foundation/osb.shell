@@ -4,7 +4,7 @@ namespace Osb.Shell.Userspace
 {
     // Phase 1c/2 shell: kernel-owned session identity plus the slice-2 line
     // editor. Verifies the kernel ABI (>= 4), runs the login flow, then a
-    // command loop with the `user@OSB cwd>` prompt. Commands: WHOAMI, LOGIN,
+    // command loop with the canonical OSB prompt `[@]` ("At OSB"). Commands: WHOAMI, LOGIN,
     // LOGOUT, SUDO <cmd>, ECHO <text>, HISTORY [N], EXIT, plus "(:N)" history
     // recall. Editing (arrows/Home/End/Delete/Backspace), Up/Down history and
     // TAB completion are handled by LineEditor/History/Completion; dispatch is
@@ -15,7 +15,6 @@ namespace Osb.Shell.Userspace
         private const int LineCap = 128;
         private const int NameCap = 32;
         private const int CwdCap = 256;
-
         private static void Main()
         {
             if (Syscall.GetABI() < Syscall.AbiVersion)
@@ -25,12 +24,12 @@ namespace Osb.Shell.Userspace
                 Syscall.PrintString("), halting.\r\n");
                 return;
             }
-
             Commands.Init();
+            I18nCatalog.LoadCatalogs();
             Login(null, 0);
+            ResolveAndSetEffectiveLanguage();
             Session();   // returns only on EXIT (which exits the process)
         }
-
         // Interactive login: "login:" and, for password-protected accounts,
         // "Password:" (no echo). The kernel decides whether a password is
         // needed: we try an empty password first; a -3 means either an unknown
@@ -45,15 +44,25 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("LOGOUT [log out the current user]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("LOGOUT");
+                    fixed (char* key = "shell.help.logout")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 18);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
             Syscall.Logout();
             Login(line, len);
         }
-
         // Command loop. Each line is read with the full line editor (history +
         // completion), then "(:N)" recall is honoured, the line is recorded in
         // history, and the first matching command runs.
@@ -122,6 +131,7 @@ namespace Osb.Shell.Userspace
                 case Commands.USER: DoUser(line, len); return;
                 case Commands.CHOWN: DoChown(line, len); return;
                 case Commands.CHMOD: DoChmod(line, len); return;
+                case Commands.CONFIG: ConfigCommands.DoConfig(line, len); return;
                 case Commands.TASK: DoTask(line, len); return;
                 case Commands.KILL: DoKill(line, len); return;
                 case Commands.WAIT: DoWait(line, len); return;
@@ -166,8 +176,19 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("ECHO [text] [print text]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("ECHO [text]");
+                    fixed (char* key = "shell.help.echo")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 14);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
@@ -186,10 +207,26 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("HISTORY [/N <n>] [list command history]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("HISTORY [/N N]");
+                    fixed (char* key = "shell.help.history")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 20);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     Syscall.PrintString("  default: last 100 entries\r\n");
-                    Syscall.PrintString("/N <n> [show last n entries]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    Syscall.PrintString("/N <n>");
+                    fixed (char* key = "shell.help.history_n")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 17);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
@@ -238,12 +275,36 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("SUDO <command> [run command as root]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("SUDO <command>");
+                    fixed (char* key = "shell.help.sudo")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
-            if (i >= len) { Syscall.PrintString("Usage: SUDO <command>\r\n"); return; }
+            if (i >= len)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.sudo.usage")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 19);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
+
+            // SUDO CONFIG runs in-process (global scope) rather than being
+            // spawned, so it can persist to A:\OSB\CONF\I18N.CONF.
+            if (ConfigCommands.TryHandleSudoConfig(line, i, len)) return;
 
             // Password prompt unless already root.
             var who = stackalloc byte[NameCap];
@@ -257,7 +318,15 @@ namespace Osb.Shell.Userspace
                 var pass = stackalloc char[NameCap];
                 int plen = LineEditor.Read(passP, ppLen, pass, NameCap, false, false);
                 Syscall.PutChar('\n');
-                if (plen < 0) { Syscall.PrintString("SUDO: aborted\r\n"); return; }
+                if (plen < 0) { 
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    fixed (char* key = "shell.sudo.aborted")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 15);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    return; 
+                }
                 var pbuf = stackalloc byte[NameCap];
                 Narrow(pass, pbuf, plen);
                 // verify password by re-logging in as the current user
@@ -265,15 +334,35 @@ namespace Osb.Shell.Userspace
                 Narrow((char*)who, nbuf, wn);
                 if (Syscall.Login(nbuf, wn, pbuf, plen) != 0)
                 {
-                    Syscall.PrintString("SUDO: password incorrect\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    fixed (char* key = "shell.sudo.password_incorrect")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 25);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
 
-            if (Syscall.Sudo() != 0) { Syscall.PrintString("User is not in the sudoers file.\r\n"); return; }
+            if (Syscall.Sudo() != 0) { 
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.sudo.not_sudoer")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 30);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return; 
+            }
 
             int pid = SpawnCmd(line + i, len - i);
-            if (pid < 0) Syscall.PrintString("SUDO: cannot run command\r\n");
+            if (pid < 0) { 
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.sudo.cannot_run")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 23);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+            }
             else Syscall.Wait(pid);
             Syscall.EndSudo();
         }
@@ -314,8 +403,19 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    Syscall.PrintString("SET [NAME[=VALUE]] [get/set environment]\r\n");
-                    Syscall.PrintString("/? [show this help]\r\n");
+                    int effLang = I18nCatalog.GetEffectiveLanguage();
+                    Syscall.PrintString("SET [NAME[=VALUE]]");
+                    fixed (char* key = "shell.help.set")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 13);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("/?");
+                    fixed (char* key = "shell.help.cmd_suffix")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 16);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     return;
                 }
             }
@@ -332,7 +432,14 @@ namespace Osb.Shell.Userspace
             for (int k = 0; k < nl && k < 63; k++) nb[k] = (byte)line[i + k];
             for (int k = 0; k < vl && k < 255; k++) vb[k] = (byte)line[vs + k];
             if (nl <= 0 || nl > 63 || vl > 255 || !Syscall.SetEnv(nb, nl, vb, vl))
-                Syscall.PrintString("Cannot set: read-only or out of memory.\r\n");
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.env.cannot_set")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 36);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+            }
         }
 
         // SET listing: 63h with nameLen 0 returns "NAME=VALUE\n" lines; print
@@ -361,14 +468,22 @@ namespace Osb.Shell.Userspace
                 Syscall.PutChar('\n');
                 any = true;
             }
-            if (!any && plen > 0) Syscall.PrintString("Environment variable not defined.\r\n");
+            if (!any && plen > 0)
+            {
+                int effLang = I18nCatalog.GetEffectiveLanguage();
+                fixed (char* key = "shell.env.not_defined")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 31);
+                }
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+            }
         }
 
-        // "<user>@OSB <cwd>>" into dst; returns its length. $PROMPT driven
-        // (Slice 3): the default is "$USER@OSB $P$G".
+        // Canonical OSB prompt: "[@]" ("At OSB") plus one separating space; the cursor is tracked independently by LineEditor.
         private static int BuildPrompt(char* dst)
         {
-            return Env.RenderPrompt(dst, Env.PromptCap);
+            dst[0] = '['; dst[1] = '@'; dst[2] = ']'; dst[3] = ' ';
+            return 4;
         }
 
         // Copy a string literal into a stack buffer; returns the length.
@@ -389,12 +504,30 @@ namespace Osb.Shell.Userspace
         {
             for (int k = 0; k < n; k++) dst[k] = (byte)src[k];
         }
-
         private static void PrintUShort(ushort v)
         {
             var buf = stackalloc char[8];
             int n = Fmt.U32(buf, v);
             Syscall.Print(buf, n);
+        }
+
+        // Resolve the effective language (user -> global -> EN-US) and set it
+        // in I18nCatalog so subsequent localized output uses it. Called at
+        // startup, after LOGIN/LOGOUT, and after a successful CONFIG change.
+        private static void ResolveAndSetEffectiveLanguage()
+        {
+            var lang = stackalloc char[8];
+            var src = stackalloc char[32];
+            int langLen = ConfigPersistence.ResolveEffectiveLanguage(lang, 8, src, 32);
+            if (langLen > 0)
+            {
+                // Map language tag to index: EN-US = 0, PT-BR = 1
+                bool isPtBr = langLen == 5 &&
+                    lang[0] == (char)'P' && lang[1] == (char)'T' &&
+                    lang[2] == (char)'-' && lang[3] == (char)'B' &&
+                    lang[4] == (char)'R';
+                I18nCatalog.SetEffectiveLanguage(isPtBr ? 1 : 0);
+            }
         }
     }
 }

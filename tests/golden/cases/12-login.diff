@@ -1,0 +1,28 @@
+--- /dev/fd/63	2026-12-01 22:15:36.283684881 -0300
++++ /dev/fd/62	2026-12-01 22:15:36.283684881 -0300
+@@ -1,11 +1,18 @@
+-login: root
++login:root
+ 
+-[@]WHOAMI
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]LOGIN
+-login: root
+ 
+-[@]WHOAMI
++A:\OSB\ROOT
++[@] LOGIN
++login:root
++
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]LOGOUT
+-login: 
++
++A:\OSB\ROOT
++[@] LOGOUT
++login:

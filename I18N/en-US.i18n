@@ -1,0 +1,114 @@
+# OSB Shell I18N catalog — en-US
+# Format: key = value
+# Keys: lowercase dotted, shell.* namespace owned by OSB
+# Placeholders: {0} for positional substitution
+
+# Login / session
+shell.login.prompt = login: 
+shell.password.prompt = Password: 
+shell.login.incorrect = Login incorrect
+shell.bye = bye
+
+# Command errors
+shell.cmd.unknown = Bad command or file name.
+shell.cmd.usage = Usage: {0}
+shell.error.path_not_found = Path not found
+shell.error.file_not_found = File not found
+shell.error.permission_denied = Permission denied
+shell.error.empty = Empty.
+shell.error.generic = Error
+
+# Environment
+shell.env.not_defined = Environment variable not defined.
+shell.env.cannot_set = Cannot set: read-only or out of memory.
+
+# History
+shell.history.no_entry = No such history entry
+
+# SUDO
+shell.sudo.password = Password: 
+shell.sudo.aborted = SUDO: aborted
+shell.sudo.password_incorrect = SUDO: password incorrect
+shell.sudo.not_sudoer = User is not in the sudoers file.
+shell.sudo.cannot_run = SUDO: cannot run command
+shell.sudo.usage = Usage: SUDO <command>
+
+# CONFIG
+shell.config.effective_language = Effective language: {0}
+shell.config.source = Source: {0}
+shell.config.invalid_language = Invalid language. Use EN-US or PT-BR.
+shell.config.no_user = No user logged in.
+shell.config.persist_failed_user = Failed to persist user configuration.
+shell.config.persist_failed_global = Failed to persist global configuration.
+shell.config.user_set = User language set to {0}
+shell.config.global_set = Global language set to {0}
+shell.config.global_not_configured = Global language: not configured (built-in EN-US)
+shell.config.source_builtin = Source: built-in default
+shell.config.source_user = Source: user configuration
+shell.config.source_global = Source: global configuration
+
+# CONFIG help
+shell.config.unknown_option = Unknown CONFIG option. Use CONFIG /I18N [EN-US|PT-BR].
+shell.help.config.list = [list effective configuration]
+shell.help.config.i18n_show = [show effective language and source]
+shell.help.config.i18n_en = [set user language to English]
+shell.help.config.i18n_pt = [set user language to Brazilian Portuguese]
+shell.help.config.sudo_list = [list global configuration]
+shell.help.config.sudo_i18n_show = [show global language and source]
+shell.help.config.sudo_i18n_en = [set global language to English]
+shell.help.config.sudo_i18n_pt = [set global language to Brazilian Portuguese]
+shell.help.cmd_suffix = [show this help]
+
+# HELP
+shell.help.no_help = No help for {0}
+shell.help.commands_header = OSB shell commands:
+shell.help.cmd_suffix = [show this help]
+
+# Help descriptions (command syntax stays in English; description translated)
+shell.help.ver_main = [show OSB version information]
+shell.help.ver_o = [show kernel version]
+shell.help.ver_s = [show shell version]
+shell.help.ver_a = [show about information]
+shell.help.cls = [clear the screen]
+shell.help.mem = [show memory information]
+shell.help.time = [show uptime]
+shell.help.date = [show current date and time]
+shell.help.ticks = [show tick count]
+shell.help.sleep = [sleep for N seconds]
+shell.help.echo = [print text]
+shell.help.set = [get/set environment]
+shell.help.dir = [list directory contents]
+shell.help.dir_w = [wide format]
+shell.help.cd = [change directory]
+shell.help.pwd = [print working directory]
+shell.help.type = [display file contents]
+shell.help.size = [show file size]
+shell.help.md = [create directory]
+shell.help.rd = [remove directory]
+shell.help.del = [delete file]
+shell.help.ren = [rename file]
+shell.help.copy = [copy file]
+shell.help.ln = [create link]
+shell.help.ln_s = [create symbolic link]
+shell.help.trash = [manage trash]
+shell.help.reboot = [reboot the system]
+shell.help.user = [add/change/del user, sudo/unsudo]
+shell.help.chown = [change file owner, root only]
+shell.help.chmod = [change file mode, owner or root]
+shell.help.task = [list tasks or run in background]
+shell.help.kill = [terminate a process]
+shell.help.wait = [wait for a process]
+shell.help.tab = [set foreground process]
+shell.help.spawn = [run an external program]
+shell.help.whoami = [show current user name]
+shell.help.login = [log in as a user]
+shell.help.logout = [log out the current user]
+shell.help.sudo = [run command as root]
+shell.help.history = [list command history]
+shell.help.history_n = [show last n entries]
+shell.help.help = [show command help]
+shell.help.exit = [exit the shell]
+shell.help.clear = [clear the screen]
+shell.help.move = [rename file]
+shell.help.cp = [copy file]
+shell.help.ps = [list tasks]

@@ -335,7 +335,6 @@ namespace Osb.Shell.Userspace
             if (!any) { Syscall.PrintString("Usage: SLEEP <seconds>\r\n"); return; }
             Syscall.PrintString("Sleeping ...\r\n");
             Syscall.Sleep(ticks * 100);   // ticks ~ 10ms each; seconds * 100
-            Syscall.PrintString("Done.\r\n");
         }
 
         // ---- slice 11: COLOR ----

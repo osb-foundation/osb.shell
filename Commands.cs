@@ -55,6 +55,7 @@ namespace Osb.Shell.Userspace
         public const int USER = 46;
         public const int CHOWN = 47;
         public const int CHMOD = 48;
+        public const int CONFIG = 49;
 
         private struct Table
         {
@@ -90,6 +91,7 @@ namespace Osb.Shell.Userspace
             Add("HISTORY", HISTORY); Add("USER", USER);
             Add("LOGIN", LOGIN); Add("LOGOUT", LOGOUT); Add("WHOAMI", WHOAMI);
             Add("CHOWN", CHOWN); Add("CHMOD", CHMOD); Add("SUDO", SUDO);
+            Add("CONFIG", CONFIG);
         }
 
         private static void Add(string s, int id)

@@ -1,8 +1,8 @@
 login: root
 
-root@OSB A:\OSB\ROOT>
+[@]
 
-root@OSB A:\OSB\ROOT>HELP
+[@]HELP
 OSB shell commands:
   VER HELP CLS CLEAR MEM REBOOT
   TIME DATE TICKS SLEEP ECHO SET DIR CD PWD TYPE SIZE MD RD
@@ -35,5 +35,5 @@ Processes:SPAWN [BAD|SPAWNER] [&]  start a ring-3 process
           TAB <pid>        bring a process to the foreground
           Add '&' to run in the background; Ctrl+C aborts a
           foreground job and returns to the shell.
-root@OSB A:\OSB\ROOT>
-root@OSB A:\OSB\ROOT>
+[@]
+[@]
