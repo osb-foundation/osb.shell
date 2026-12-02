@@ -43,7 +43,7 @@ import sys
 import time
 import vga
 
-PROMPT_RE = re.compile(r"> ?$")
+PROMPT_RE = re.compile(r"\[\@\] ?$")
 LOGIN_RE = re.compile(r"login: ?$")
 # Guest death: no 25 s timeout unless the expectation is that very line.
 FATAL_RE = re.compile(rb"Boot program exited\. Halting\.|Failed to launch boot program|PANIC|panic:|Exception|triple fault", re.I)
