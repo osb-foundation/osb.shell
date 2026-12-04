@@ -49,3 +49,7 @@
 37-envapi        3          spec
 99-stress        4          spec
 38-oslang-vars    1a.1       spec
+
+# Card 23: persistent Shell history (HISTORY.LOG) — QEMU visibility/persistence.
+# 90-history-persist is the validated regression case (logout/login restore).
+90-history-persist      2          legacy

@@ -60,6 +60,13 @@ namespace OsbKT
             return n;
         }
 
+        public static void DateTime(out int y, out int mo, out int d, out int h, out int mi, out int s)
+        {
+            // Host-side stand-in: fixed plausible clock values (history tests
+            // do not assert on the clock itself).
+            y = 2026; mo = 12; d = 2; h = 6; mi = 8; s = 41;
+        }
+
         public static bool ResolvePath(char* path, int len, out uint ino, out ushort mode, out ushort uid, out ulong size)
         {
             ino = 0;

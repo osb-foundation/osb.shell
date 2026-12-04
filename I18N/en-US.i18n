@@ -24,6 +24,15 @@ shell.env.cannot_set = Cannot set: read-only or out of memory.
 
 # History
 shell.history.no_entry = No such history entry
+shell.history.save_failed = History may not be saved (disk error).
+shell.history.empty = No commands in history yet.
+shell.history.no_match = No commands in history start with '{0}'.
+shell.history.press_enter = -----Press ENTER to continue----
+shell.history.repeat_number = Which number to repeat (ENTER for none)? 
+shell.history.invalid_number = Invalid number.
+shell.history.help = List command history.
+shell.history.help_n = Show last N entries.
+shell.history.help_filter = Filter by command prefix.
 
 # SUDO
 shell.sudo.password = Password: 

@@ -60,6 +60,7 @@ namespace Osb.Shell.Userspace
                     return;
                 }
             }
+            HistoryPersistence.Disable();
             Syscall.Logout();
             Login(line, len);
         }
@@ -196,10 +197,15 @@ namespace Osb.Shell.Userspace
             Syscall.PutChar('\r'); Syscall.PutChar('\n');
         }
 
-        // HISTORY [/N <n>]: list the last N entries (default 100). Format "%5d  <line>".
-        // A bare number (`HISTORY 2`) is treated as the count, per MIGRATION §1.3.
+        // HISTORY [N|text]: list history entries. Legacy behavior:
+//   HISTORY           - last 100 entries
+//   HISTORY N         - last N entries (N > 0)
+//   HISTORY text      - filter by command prefix (case-insensitive)
+// After listing, prompts for entry number to re-execute.
+// Pagination: 20 entries per page.
         private static void DoHistory(char* line, int len)
         {
+            int effLang = I18nCatalog.GetEffectiveLanguage();
             int i = 7;        // skip "HISTORY"
             while (i < len && line[i] == ' ') i++;
             if (i < len && line[i] == '/')
@@ -207,18 +213,23 @@ namespace Osb.Shell.Userspace
                 i++;
                 if (i < len && line[i] == '?')
                 {
-                    int effLang = I18nCatalog.GetEffectiveLanguage();
-                    Syscall.PrintString("HISTORY [/N N]");
+                    Syscall.PrintString("HISTORY [N|text]");
                     fixed (char* key = "shell.help.history")
                     {
                         I18nCatalog.PrintKey(effLang, key, 20);
                     }
                     Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     Syscall.PrintString("  default: last 100 entries\r\n");
-                    Syscall.PrintString("/N <n>");
+                    Syscall.PrintString("  N: show last N entries\r\n");
                     fixed (char* key = "shell.help.history_n")
                     {
                         I18nCatalog.PrintKey(effLang, key, 17);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    Syscall.PrintString("  text: filter by command prefix\r\n");
+                    fixed (char* key = "shell.help.history_filter")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 27);
                     }
                     Syscall.PutChar('\r'); Syscall.PutChar('\n');
                     Syscall.PrintString("/?");
@@ -230,37 +241,140 @@ namespace Osb.Shell.Userspace
                     return;
                 }
             }
-            int count = 100;
-            bool anyCount = false;
-            if (i < len && (line[i] == 'N' || line[i] == 'n'))
-            {
-                i++;
-                while (i < len && line[i] == ' ') i++;
-                anyCount = true;
-            }
-            else if (i < len && line[i] >= '0' && line[i] <= '9')
-            {
-                anyCount = true;
-            }
-            while (i < len && line[i] >= '0' && line[i] <= '9')
-            {
-                count = count * 10 + (line[i] - '0'); i++; anyCount = true;
-            }
-            if (!anyCount || count <= 0) count = 100;
+
             int total = History.Count;
-            int start = count < total ? total - count : 0;
-            var num = stackalloc char[8];
-            var ebuf = stackalloc char[History.LineCap];
-            for (int idx = start; idx < total; idx++)
+            if (total == 0)
             {
-                int nl = Fmt.U32(num, (uint)History.NumberOf(idx));
-                for (int k = nl; k < 5; k++) Syscall.PutChar(' ');
-                Syscall.Print(num, nl);
-                Syscall.PrintString("  ");
-                int elen;
-                History.CopyVisible(idx, ebuf, out elen);
-                Syscall.Print(ebuf, elen);
+                fixed (char* key = "shell.history.empty")
+                {
+                    I18nCatalog.PrintKey(effLang, key, 25);
+                }
                 Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                return;
+            }
+
+            // Determine display mode
+            bool isFilter = false;
+            int requestedCount = 100;
+            var filterBuf = stackalloc char[History.LineCap];
+            int filterLen = 0;
+
+            if (i < len)
+            {
+                // Check if it's a number
+                if (line[i] >= '0' && line[i] <= '9')
+                {
+                    int n = 0;
+                    bool anyDigit = false;
+                    while (i < len && line[i] >= '0' && line[i] <= '9')
+                    {
+                        n = n * 10 + (line[i] - '0');
+                        i++;
+                        anyDigit = true;
+                    }
+                    if (anyDigit && n > 0)
+                    {
+                        requestedCount = n;
+                    }
+                    else
+                    {
+                        requestedCount = 100;
+                    }
+                }
+                else
+                {
+                    // Filter by prefix
+                    isFilter = true;
+                    while (i < len && filterLen < History.LineCap - 1)
+                    {
+                        filterBuf[filterLen++] = line[i++];
+                    }
+                    filterBuf[filterLen] = '\0';
+                }
+            }
+
+            // Collect entries to display (in chronological order)
+            var displayIndices = stackalloc int[History.MaxEntries];
+            int displayCount = 0;
+
+            if (isFilter)
+            {
+                // Filter by prefix (case-insensitive)
+                var entryBuf = stackalloc char[History.LineCap];
+                for (int idx = 0; idx < total; idx++)
+                {
+                    int elen;
+                    History.CopyVisible(idx, entryBuf, out elen);
+                    if (elen <= 0) continue;
+
+                    // Check if entry starts with filter (case-insensitive)
+                    bool match = elen >= filterLen;
+                    for (int k = 0; match && k < filterLen; k++)
+                    {
+                        char a = entryBuf[k];
+                        char b = filterBuf[k];
+                        if (a >= 'a' && a <= 'z') a -= (char)32;
+                        if (b >= 'a' && b <= 'z') b -= (char)32;
+                        if (a != b) match = false;
+                    }
+                    if (match)
+                    {
+                        displayIndices[displayCount++] = idx;
+                    }
+                }
+                if (displayCount == 0)
+                {
+                    fixed (char* key = "shell.history.no_match")
+                    {
+                        // Use PrintKeyFmt with filterBuf as the format value
+                        I18nCatalog.PrintKeyFmt(effLang, key, 23, filterBuf, filterLen);
+                    }
+                    Syscall.PutChar('\r'); Syscall.PutChar('\n');
+                    return;
+                }
+            }
+            else
+            {
+                // Last N entries
+                int count = requestedCount < total ? requestedCount : total;
+                int start = total - count;
+                for (int idx = start; idx < total; idx++)
+                {
+                    displayIndices[displayCount++] = idx;
+                }
+            }
+
+            // Display with pagination (20 per page)
+            const int pageSize = 20;
+            var numBuf = stackalloc char[8];
+            var cmdBuf = stackalloc char[History.LineCap];
+
+            for (int d = 0; d < displayCount; d++)
+            {
+                int idx = displayIndices[d];
+                int entryNum = History.NumberOf(idx);
+
+                int nlen = Fmt.U32(numBuf, (uint)entryNum);
+                for (int k = nlen; k < 5; k++) Syscall.PutChar(' ');
+                Syscall.Print(numBuf, nlen);
+                Syscall.PrintString("  ");
+
+                int clen;
+                History.CopyVisible(idx, cmdBuf, out clen);
+                Syscall.Print(cmdBuf, clen);
+                Syscall.PutChar('\r'); Syscall.PutChar('\n');
+
+                // Pagination
+                if ((d + 1) % pageSize == 0 && d + 1 < displayCount)
+                {
+                    fixed (char* key = "shell.history.press_enter")
+                    {
+                        I18nCatalog.PrintKey(effLang, key, 33);
+                    }
+                    // Wait for Enter
+                    var dummy = stackalloc char[1];
+                    LineEditor.Read(null, 0, dummy, 1, true, false);
+                }
             }
         }
 

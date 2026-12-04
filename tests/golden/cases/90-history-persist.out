@@ -1,0 +1,24 @@
+login:root
+
+A:\OSB\ROOT
+[@] ECHO persist1
+persist1
+
+A:\OSB\ROOT
+[@] ECHO persist2
+persist2
+
+A:\OSB\ROOT
+[@] LOGOUT
+login:root
+
+
+A:\OSB\ROOT
+[@] HISTORY
+    1  ECHO persist1
+    2  ECHO persist2
+    3  LOGOUT
+    4  HISTORY
+
+A:\OSB\ROOT
+[@] 
