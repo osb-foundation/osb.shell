@@ -36,7 +36,8 @@ namespace Osb.Shell.Userspace
                     {
                         Syscall.Print(rc, rlen);           // echo the line being re-run
                         Syscall.PutChar('\r'); Syscall.PutChar('\n');
-                        History.Push(rc, rlen);            // record (consecutive dups skipped)
+                        if (History.Push(rc, rlen))
+                            HistoryPersistence.SaveCurrentOrWarn();
                         Dispatch(rc, rlen);
                     }
                     else
@@ -51,7 +52,8 @@ namespace Osb.Shell.Userspace
                 }
                 else
                 {
-                    History.Push(line, len);
+                    if (History.Push(line, len))
+                        HistoryPersistence.SaveCurrentOrWarn();
                     // Expand $VAR references ($USER, $HOME, ...) before dispatch.
                     // Undefined names round-trip, so SET PROMPT=$P$G keeps its tokens.
                     int elen = Env.Expand(line, len, expanded, Env.ExpandCap);

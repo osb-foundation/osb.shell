@@ -24,6 +24,15 @@ shell.env.cannot_set = Não é possível definir: somente leitura ou memória in
 
 # History
 shell.history.no_entry = Nenhuma entrada do histórico.
+shell.history.save_failed = O histórico pode não ser salvo (erro de disco).
+shell.history.empty = Nenhum comando no histórico ainda.
+shell.history.no_match = Nenhum comando no histórico começa com '{0}'.
+shell.history.press_enter = -----Pressione ENTER para continuar----
+shell.history.repeat_number = Repetir qual número (ENTER para nenhum)? 
+shell.history.invalid_number = Número inválido.
+shell.history.help = Listar histórico de comandos.
+shell.history.help_n = Mostrar últimas N entradas.
+shell.history.help_filter = Filtrar por prefixo do comando.
 
 # SUDO
 shell.sudo.password = Senha: 

@@ -1,4 +1,3 @@
-using System;
 using OsbKT;
 
 namespace Osb.Shell.Userspace
@@ -45,14 +44,26 @@ namespace Osb.Shell.Userspace
                 if (nlen <= 0) continue;   // aborted or empty: re-prompt
                 Narrow(name, nbuf, nlen);  // char (UTF-16) -> byte string
 
-                if (Syscall.Login(nbuf, nlen, null, 0) == 0) { Syscall.PutChar('\n'); ResolveAndSetEffectiveLanguage(); return; }
+                if (Syscall.Login(nbuf, nlen, null, 0) == 0) 
+                { 
+                    Syscall.PutChar('\n'); 
+                    ResolveAndSetEffectiveLanguage(); 
+                    HistoryPersistence.Enable(name, nlen);
+                    return; 
+                }
 
                 int plen = LineEditor.Read(passP, ppLen, pass, NameCap, false, false);
                 Syscall.PutChar('\n');   // the extra newline the legacy flow prints
                 if (plen < 0) continue;
                 Narrow(pass, pbuf, plen);
 
-                if (Syscall.Login(nbuf, nlen, pbuf, plen) == 0) { Syscall.PutChar('\n'); ResolveAndSetEffectiveLanguage(); return; }
+                if (Syscall.Login(nbuf, nlen, pbuf, plen) == 0) 
+                { 
+                    Syscall.PutChar('\n'); 
+                    ResolveAndSetEffectiveLanguage(); 
+                    HistoryPersistence.Enable(name, nlen);
+                    return; 
+                }
                 effLang = I18nCatalog.GetEffectiveLanguage();
                 fixed (char* key = "shell.login.incorrect")
                 {

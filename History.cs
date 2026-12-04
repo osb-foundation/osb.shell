@@ -2,23 +2,25 @@ using OsbKT;
 
 namespace Osb.Shell.Userspace
 {
-    // Slice 2 history: a fixed-size ring of submitted command lines, ported
-    // from the legacy in-kernel History (Osb.Kernel.Shell.History) minus the
-    // Vga/ListCommand output (that becomes a shell command). No managed arrays
-    // (the freestanding runtime has none): the ring lives in a fixed struct.
+    // Slice 2 history: a fixed-size ring of submitted command lines with timestamps.
     //
     // Entry numbers are the monotonic push order (1-based), so `HISTORY` prints
     // stable numbers and `(:N)` re-runs entry N. Up/Down navigation keeps a
     // draft of the line being edited so Down can restore it. Empty lines and
     // consecutive duplicates are skipped (legacy parity).
+    //
+    // MaxEntries = 1000 (legacy parity). Each entry stores command + timestamp.
     internal static unsafe class History
     {
-        public const int MaxEntries = 256;    // ring slots (matches Layout)
-        public const int LineCap = 128;       // chars per entry
+        public const int MaxEntries = 1000;   // ring slots (legacy parity)
+        public const int LineCap = 128;       // chars per command entry
+        public const int TimestampLen = 19;   // "yyyy-MM-dd HH:mm:ss" length
+        public const int TimestampCap = TimestampLen + 1; // + NUL
 
         private struct Ring
         {
-            public fixed char buf[MaxEntries * LineCap];
+            public fixed char cmds[MaxEntries * LineCap];
+            public fixed char timestamps[MaxEntries * TimestampCap];
             public fixed int lens[MaxEntries];
             public fixed char draft[LineCap];
             public int pushed;    // total entries ever pushed (entry numbers)
@@ -31,11 +33,13 @@ namespace Osb.Shell.Userspace
         // Entries currently visible in the ring.
         public static int Count => _r.pushed < MaxEntries ? _r.pushed : MaxEntries;
 
-        // Records a submitted line. Empty lines and consecutive duplicates are
-        // skipped; navigation resets to the draft.
-        public static void Push(char* line, int len)
+        // Records a submitted line with current timestamp. Empty lines and consecutive
+        // duplicates are skipped; navigation resets to the draft.
+        // Returns true when an entry was actually added (false for blank/duplicate),
+        // so callers can persist only on a real change.
+        public static bool Push(char* line, int len)
         {
-            if (len <= 0) return;
+            if (len <= 0) return false;
             if (len > LineCap - 1) len = LineCap - 1;
 
             if (Count > 0)
@@ -46,18 +50,29 @@ namespace Osb.Shell.Userspace
                     bool same = true;
                     for (int k = 0; k < len; k++)
                         if (EntryChar(last, k) != line[k]) { same = false; break; }
-                    if (same) { _r.nav = -1; return; }   // consecutive duplicate
+                    if (same) { _r.nav = -1; return false; }   // consecutive duplicate
                 }
             }
 
             int slot = _r.pushed % MaxEntries;
-            fixed (char* b = _r.buf)
+            fixed (char* b = _r.cmds)
             {
                 for (int k = 0; k < len; k++) b[slot * LineCap + k] = line[k];
             }
             _r.lens[slot] = len;
+
+            // Store current timestamp
+            var ts = stackalloc char[TimestampCap];
+            GetCurrentTimestamp(ts, TimestampCap);
+            fixed (char* t = _r.timestamps)
+            {
+                for (int k = 0; k < TimestampLen; k++) t[slot * TimestampCap + k] = ts[k];
+                t[slot * TimestampCap + TimestampLen] = '\0';
+            }
+
             _r.pushed++;
             _r.nav = -1;
+            return true;
         }
 
         // Copies entry number `num` (1-based push order) into `dst`.
@@ -71,7 +86,7 @@ namespace Osb.Shell.Userspace
             int l = _r.lens[SlotOf(idx)];
             if (l > LineCap - 1) l = LineCap - 1;
             int slot = SlotOf(idx);
-            fixed (char* b = _r.buf)
+            fixed (char* b = _r.cmds)
             {
                 for (int k = 0; k < l; k++) dst[k] = b[slot * LineCap + k];
             }
@@ -87,11 +102,26 @@ namespace Osb.Shell.Userspace
             int l = _r.lens[SlotOf(idx)];
             if (l > LineCap - 1) l = LineCap - 1;
             int slot = SlotOf(idx);
-            fixed (char* b = _r.buf)
+            fixed (char* b = _r.cmds)
             {
                 for (int k = 0; k < l; k++) dst[k] = b[slot * LineCap + k];
             }
             len = l;
+            return true;
+        }
+
+        // Copies timestamp of visible entry `idx` (0 = oldest visible) into `dst`.
+        // Returns true on success, false if idx out of range.
+        public static bool CopyTimestamp(int idx, char* dst, out int len)
+        {
+            len = 0;
+            if (idx < 0 || idx >= Count) return false;
+            int slot = SlotOf(idx);
+            fixed (char* t = _r.timestamps)
+            {
+                for (int k = 0; k < TimestampLen; k++) dst[k] = t[slot * TimestampCap + k];
+            }
+            len = TimestampLen;
             return true;
         }
 
@@ -124,6 +154,14 @@ namespace Osb.Shell.Userspace
             }
             if (!digits || i != len - 1 || line[i] != ')') return false;
             return TryRecall(n, outLine, out outLen);
+        }
+
+        // Clears the ring (e.g. before loading persisted history on login).
+        public static void Reset()
+        {
+            _r.pushed = 0;
+            _r.nav = -1;
+            _r.draftLen = 0;
         }
 
         // Drops the navigation cursor (after running a line or Ctrl+C).
@@ -186,7 +224,38 @@ namespace Osb.Shell.Userspace
         private static char EntryChar(int idx, int pos)
         {
             int slot = SlotOf(idx);
-            return _r.buf[slot * LineCap + pos];
+            return _r.cmds[slot * LineCap + pos];
+        }
+
+        // Gets current timestamp as "yyyy-MM-dd HH:mm:ss" via DATETIME syscall.
+        private static void GetCurrentTimestamp(char* buf, int cap)
+        {
+            int y, mo, d, h, mi, s;
+            Syscall.DateTime(out y, out mo, out d, out h, out mi, out s);
+            // Format: yyyy-MM-dd HH:mm:ss (19 chars). The RTC year is two
+            // digits (00-99, offset from 2000), so widen to a full year.
+            int y4 = 2000 + y;
+            int n = 0;
+            buf[n++] = (char)('0' + (y4 / 1000) % 10);
+            buf[n++] = (char)('0' + (y4 / 100) % 10);
+            buf[n++] = (char)('0' + (y4 / 10) % 10);
+            buf[n++] = (char)('0' + y4 % 10);
+            buf[n++] = '-';
+            buf[n++] = (char)('0' + mo / 10);
+            buf[n++] = (char)('0' + mo % 10);
+            buf[n++] = '-';
+            buf[n++] = (char)('0' + d / 10);
+            buf[n++] = (char)('0' + d % 10);
+            buf[n++] = ' ';
+            buf[n++] = (char)('0' + h / 10);
+            buf[n++] = (char)('0' + h % 10);
+            buf[n++] = ':';
+            buf[n++] = (char)('0' + mi / 10);
+            buf[n++] = (char)('0' + mi % 10);
+            buf[n++] = ':';
+            buf[n++] = (char)('0' + s / 10);
+            buf[n++] = (char)('0' + s % 10);
+            buf[n] = '\0';
         }
     }
 }

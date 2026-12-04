@@ -38,6 +38,7 @@
     <Compile Include="FileCommands.cs" />
     <Compile Include="LineEditor.cs" />
     <Compile Include="History.cs" />
+    <Compile Include="HistoryPersistence.cs" />
     <Compile Include="Commands.cs" />
     <Compile Include="ConfigCommands.cs" />
     <Compile Include="ConfigPersistence.cs" />

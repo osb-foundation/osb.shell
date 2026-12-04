@@ -248,7 +248,12 @@ namespace Osb.Shell.Userspace
                     return;
                 }
             }
+            // Save the current session before the machine resets: history is only
+            // written by Disable() (logout or reboot), otherwise a reboot would
+            // drop the commands logged in this session.
+            HistoryPersistence.Disable();
             Syscall.PrintString("Rebooting ...\r\n");
+            Syscall.Reboot();
         }
 
         private static void DoTime(char* line, int len)
