@@ -1,0 +1,174 @@
+--- /mnt/Data/Nextcloud/Projects/osb/osb.shell/tests/golden/cases/31-edit-wrap.vga	2026-11-30 17:19:13.450155606 -0300
++++ /tmp/osb-golden-JPOS1U/run-33-okjn9s/vga	2026-12-01 23:15:26.064682615 -0300
+@@ -12,10 +12,11 @@
+ builds)
+ Mouse: PS/2 IRQ12 (stream mode).
+ 
+-login: root
++login:root
+ 
+-[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
++A:\OSB\ROOT
++[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
++aaaaaaaaaaaaaaaaaaaaaaaa
+ 
+ 
+ 
+@@ -23,8 +24,7 @@
+ 
+ 
+ 
+-
+-=== CRTC row=16 col=41 ===
++=== CRTC row=17 col=24 ===
+ === VGA left30 ===
+ OSB - Operating System Basic
+ Bootable kernel prototype (C# / NativeAOT, bare metal)
+@@ -39,11 +39,11 @@
+ builds)
+ Mouse: PS/2 IRQ12 (stream mode).
+ 
+-login: root
+-
+-[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
++login:root
+ 
++A:\OSB\ROOT
++[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
++aaaaaaaaaaaaaaaaaaaaaaaa
+ 
+ 
+ 
+@@ -51,7 +51,7 @@
+ 
+ 
+ 
+-=== CRTC row=16 col=11 ===
++=== CRTC row=16 col=74 ===
+ === VGA insert ===
+ OSB - Operating System Basic
+ Bootable kernel prototype (C# / NativeAOT, bare metal)
+@@ -66,10 +66,11 @@
+ builds)
+ Mouse: PS/2 IRQ12 (stream mode).
+ 
+-login: root
++login:root
+ 
+-[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+-aaaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
++A:\OSB\ROOT
++[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaa
++aaaaaaaaaaaaaaaaaaaaaaaaaa
+ 
+ 
+ 
+@@ -77,8 +78,7 @@
+ 
+ 
+ 
+-
+-=== CRTC row=16 col=13 ===
++=== CRTC row=16 col=76 ===
+ === VGA home ===
+ OSB - Operating System Basic
+ Bootable kernel prototype (C# / NativeAOT, bare metal)
+@@ -93,11 +93,11 @@
+ builds)
+ Mouse: PS/2 IRQ12 (stream mode).
+ 
+-login: root
+-
+-[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+-aaaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
++login:root
+ 
++A:\OSB\ROOT
++[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaa
++aaaaaaaaaaaaaaaaaaaaaaaaaa
+ 
+ 
+ 
+@@ -105,7 +105,7 @@
+ 
+ 
+ 
+-=== CRTC row=15 col=21 ===
++=== CRTC row=16 col=4 ===
+ === VGA right5 ===
+ OSB - Operating System Basic
+ Bootable kernel prototype (C# / NativeAOT, bare metal)
+@@ -120,10 +120,11 @@
+ builds)
+ Mouse: PS/2 IRQ12 (stream mode).
+ 
+-login: root
++login:root
+ 
+-[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+-aaaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
++A:\OSB\ROOT
++[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaa
++aaaaaaaaaaaaaaaaaaaaaaaaaa
+ 
+ 
+ 
+@@ -131,8 +132,7 @@
+ 
+ 
+ 
+-
+-=== CRTC row=15 col=26 ===
++=== CRTC row=16 col=9 ===
+ === VGA delete ===
+ OSB - Operating System Basic
+ Bootable kernel prototype (C# / NativeAOT, bare metal)
+@@ -147,11 +147,11 @@
+ builds)
+ Mouse: PS/2 IRQ12 (stream mode).
+ 
+-login: root
+-
+-[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+-aaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
++login:root
+ 
++A:\OSB\ROOT
++[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaaa
++aaaaaaaaaaaaaaaaaaaaaaaaa
+ 
+ 
+ 
+@@ -159,7 +159,7 @@
+ 
+ 
+ 
+-=== CRTC row=15 col=26 ===
++=== CRTC row=16 col=9 ===
+ === VGA backspace ===
+ OSB - Operating System Basic
+ Bootable kernel prototype (C# / NativeAOT, bare metal)
+@@ -174,11 +174,11 @@
+ builds)
+ Mouse: PS/2 IRQ12 (stream mode).
+ 
+-login: root
+-
+-[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+-aaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
++login:root
+ 
++A:\OSB\ROOT
++[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaaaa
++aaaaaaaaaaaaaaaaaaaaaaaa
+ 
+ 
+ 
+@@ -186,4 +186,4 @@
+ 
+ 
+ 
+-=== CRTC row=15 col=25 ===
++=== CRTC row=16 col=8 ===

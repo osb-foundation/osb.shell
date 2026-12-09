@@ -1,0 +1,10677 @@
+--- /dev/fd/63	2026-12-01 23:18:58.150897935 -0300
++++ /dev/fd/62	2026-12-01 23:18:58.150897935 -0300
+@@ -1,4671 +1,8004 @@
+-login: root
++login:root
+ 
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1
++
++A:\OSB\ROOT
++[@] ECHO stress-1
+ stress-1
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-7
++
++A:\OSB\ROOT
++[@] ECHO stress-7
+ stress-7
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-13
++
++A:\OSB\ROOT
++[@] ECHO stress-13
+ stress-13
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-19
++
++A:\OSB\ROOT
++[@] ECHO stress-19
+ stress-19
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-25
++
++A:\OSB\ROOT
++[@] ECHO stress-25
+ stress-25
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-31
++
++A:\OSB\ROOT
++[@] ECHO stress-31
+ stress-31
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-37
++
++A:\OSB\ROOT
++[@] ECHO stress-37
+ stress-37
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-43
++
++A:\OSB\ROOT
++[@] ECHO stress-43
+ stress-43
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-49
++
++A:\OSB\ROOT
++[@] ECHO stress-49
+ stress-49
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-55
++
++A:\OSB\ROOT
++[@] ECHO stress-55
+ stress-55
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-61
++
++A:\OSB\ROOT
++[@] ECHO stress-61
+ stress-61
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-67
++
++A:\OSB\ROOT
++[@] ECHO stress-67
+ stress-67
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-73
++
++A:\OSB\ROOT
++[@] ECHO stress-73
+ stress-73
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-79
++
++A:\OSB\ROOT
++[@] ECHO stress-79
+ stress-79
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-85
++
++A:\OSB\ROOT
++[@] ECHO stress-85
+ stress-85
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-91
++
++A:\OSB\ROOT
++[@] ECHO stress-91
+ stress-91
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-97
++
++A:\OSB\ROOT
++[@] ECHO stress-97
+ stress-97
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-103
++
++A:\OSB\ROOT
++[@] ECHO stress-103
+ stress-103
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-109
++
++A:\OSB\ROOT
++[@] ECHO stress-109
+ stress-109
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-115
++
++A:\OSB\ROOT
++[@] ECHO stress-115
+ stress-115
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-121
++
++A:\OSB\ROOT
++[@] ECHO stress-121
+ stress-121
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-127
++
++A:\OSB\ROOT
++[@] ECHO stress-127
+ stress-127
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-133
++
++A:\OSB\ROOT
++[@] ECHO stress-133
+ stress-133
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-139
++
++A:\OSB\ROOT
++[@] ECHO stress-139
+ stress-139
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-145
++
++A:\OSB\ROOT
++[@] ECHO stress-145
+ stress-145
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-151
++
++A:\OSB\ROOT
++[@] ECHO stress-151
+ stress-151
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-157
++
++A:\OSB\ROOT
++[@] ECHO stress-157
+ stress-157
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-163
++
++A:\OSB\ROOT
++[@] ECHO stress-163
+ stress-163
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-169
++
++A:\OSB\ROOT
++[@] ECHO stress-169
+ stress-169
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-175
++
++A:\OSB\ROOT
++[@] ECHO stress-175
+ stress-175
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-181
++
++A:\OSB\ROOT
++[@] ECHO stress-181
+ stress-181
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-187
++
++A:\OSB\ROOT
++[@] ECHO stress-187
+ stress-187
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-193
++
++A:\OSB\ROOT
++[@] ECHO stress-193
+ stress-193
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-199
++
++A:\OSB\ROOT
++[@] ECHO stress-199
+ stress-199
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-205
++
++A:\OSB\ROOT
++[@] ECHO stress-205
+ stress-205
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-211
++
++A:\OSB\ROOT
++[@] ECHO stress-211
+ stress-211
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-217
++
++A:\OSB\ROOT
++[@] ECHO stress-217
+ stress-217
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-223
++
++A:\OSB\ROOT
++[@] ECHO stress-223
+ stress-223
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-229
++
++A:\OSB\ROOT
++[@] ECHO stress-229
+ stress-229
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-235
++
++A:\OSB\ROOT
++[@] ECHO stress-235
+ stress-235
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-241
++
++A:\OSB\ROOT
++[@] ECHO stress-241
+ stress-241
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-247
++
++A:\OSB\ROOT
++[@] ECHO stress-247
+ stress-247
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-253
++
++A:\OSB\ROOT
++[@] ECHO stress-253
+ stress-253
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-259
++
++A:\OSB\ROOT
++[@] ECHO stress-259
+ stress-259
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-265
++
++A:\OSB\ROOT
++[@] ECHO stress-265
+ stress-265
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-271
++
++A:\OSB\ROOT
++[@] ECHO stress-271
+ stress-271
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-277
++
++A:\OSB\ROOT
++[@] ECHO stress-277
+ stress-277
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-283
++
++A:\OSB\ROOT
++[@] ECHO stress-283
+ stress-283
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-289
++
++A:\OSB\ROOT
++[@] ECHO stress-289
+ stress-289
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-295
++
++A:\OSB\ROOT
++[@] ECHO stress-295
+ stress-295
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-301
++
++A:\OSB\ROOT
++[@] ECHO stress-301
+ stress-301
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-307
++
++A:\OSB\ROOT
++[@] ECHO stress-307
+ stress-307
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-313
++
++A:\OSB\ROOT
++[@] ECHO stress-313
+ stress-313
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-319
++
++A:\OSB\ROOT
++[@] ECHO stress-319
+ stress-319
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-325
++
++A:\OSB\ROOT
++[@] ECHO stress-325
+ stress-325
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-331
++
++A:\OSB\ROOT
++[@] ECHO stress-331
+ stress-331
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-337
++
++A:\OSB\ROOT
++[@] ECHO stress-337
+ stress-337
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-343
++
++A:\OSB\ROOT
++[@] ECHO stress-343
+ stress-343
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-349
++
++A:\OSB\ROOT
++[@] ECHO stress-349
+ stress-349
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-355
++
++A:\OSB\ROOT
++[@] ECHO stress-355
+ stress-355
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-361
++
++A:\OSB\ROOT
++[@] ECHO stress-361
+ stress-361
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-367
++
++A:\OSB\ROOT
++[@] ECHO stress-367
+ stress-367
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-373
++
++A:\OSB\ROOT
++[@] ECHO stress-373
+ stress-373
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-379
++
++A:\OSB\ROOT
++[@] ECHO stress-379
+ stress-379
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-385
++
++A:\OSB\ROOT
++[@] ECHO stress-385
+ stress-385
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-391
++
++A:\OSB\ROOT
++[@] ECHO stress-391
+ stress-391
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-397
++
++A:\OSB\ROOT
++[@] ECHO stress-397
+ stress-397
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-403
++
++A:\OSB\ROOT
++[@] ECHO stress-403
+ stress-403
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-409
++
++A:\OSB\ROOT
++[@] ECHO stress-409
+ stress-409
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-415
++
++A:\OSB\ROOT
++[@] ECHO stress-415
+ stress-415
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-421
++
++A:\OSB\ROOT
++[@] ECHO stress-421
+ stress-421
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-427
++
++A:\OSB\ROOT
++[@] ECHO stress-427
+ stress-427
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-433
++
++A:\OSB\ROOT
++[@] ECHO stress-433
+ stress-433
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-439
++
++A:\OSB\ROOT
++[@] ECHO stress-439
+ stress-439
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-445
++
++A:\OSB\ROOT
++[@] ECHO stress-445
+ stress-445
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-451
++
++A:\OSB\ROOT
++[@] ECHO stress-451
+ stress-451
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-457
++
++A:\OSB\ROOT
++[@] ECHO stress-457
+ stress-457
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-463
++
++A:\OSB\ROOT
++[@] ECHO stress-463
+ stress-463
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-469
++
++A:\OSB\ROOT
++[@] ECHO stress-469
+ stress-469
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-475
++
++A:\OSB\ROOT
++[@] ECHO stress-475
+ stress-475
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-481
++
++A:\OSB\ROOT
++[@] ECHO stress-481
+ stress-481
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-487
++
++A:\OSB\ROOT
++[@] ECHO stress-487
+ stress-487
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-493
++
++A:\OSB\ROOT
++[@] ECHO stress-493
+ stress-493
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-499
++
++A:\OSB\ROOT
++[@] ECHO stress-499
+ stress-499
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-505
++
++A:\OSB\ROOT
++[@] ECHO stress-505
+ stress-505
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-511
++
++A:\OSB\ROOT
++[@] ECHO stress-511
+ stress-511
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-517
++
++A:\OSB\ROOT
++[@] ECHO stress-517
+ stress-517
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-523
++
++A:\OSB\ROOT
++[@] ECHO stress-523
+ stress-523
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-529
++
++A:\OSB\ROOT
++[@] ECHO stress-529
+ stress-529
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-535
++
++A:\OSB\ROOT
++[@] ECHO stress-535
+ stress-535
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-541
++
++A:\OSB\ROOT
++[@] ECHO stress-541
+ stress-541
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-547
++
++A:\OSB\ROOT
++[@] ECHO stress-547
+ stress-547
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-553
++
++A:\OSB\ROOT
++[@] ECHO stress-553
+ stress-553
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-559
++
++A:\OSB\ROOT
++[@] ECHO stress-559
+ stress-559
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-565
++
++A:\OSB\ROOT
++[@] ECHO stress-565
+ stress-565
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-571
++
++A:\OSB\ROOT
++[@] ECHO stress-571
+ stress-571
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-577
++
++A:\OSB\ROOT
++[@] ECHO stress-577
+ stress-577
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-583
++
++A:\OSB\ROOT
++[@] ECHO stress-583
+ stress-583
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-589
++
++A:\OSB\ROOT
++[@] ECHO stress-589
+ stress-589
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-595
++
++A:\OSB\ROOT
++[@] ECHO stress-595
+ stress-595
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-601
++
++A:\OSB\ROOT
++[@] ECHO stress-601
+ stress-601
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-607
++
++A:\OSB\ROOT
++[@] ECHO stress-607
+ stress-607
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-613
++
++A:\OSB\ROOT
++[@] ECHO stress-613
+ stress-613
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-619
++
++A:\OSB\ROOT
++[@] ECHO stress-619
+ stress-619
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-625
++
++A:\OSB\ROOT
++[@] ECHO stress-625
+ stress-625
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-631
++
++A:\OSB\ROOT
++[@] ECHO stress-631
+ stress-631
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-637
++
++A:\OSB\ROOT
++[@] ECHO stress-637
+ stress-637
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-643
++
++A:\OSB\ROOT
++[@] ECHO stress-643
+ stress-643
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-649
++
++A:\OSB\ROOT
++[@] ECHO stress-649
+ stress-649
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-655
++
++A:\OSB\ROOT
++[@] ECHO stress-655
+ stress-655
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-661
++
++A:\OSB\ROOT
++[@] ECHO stress-661
+ stress-661
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-667
++
++A:\OSB\ROOT
++[@] ECHO stress-667
+ stress-667
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-673
++
++A:\OSB\ROOT
++[@] ECHO stress-673
+ stress-673
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-679
++
++A:\OSB\ROOT
++[@] ECHO stress-679
+ stress-679
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-685
++
++A:\OSB\ROOT
++[@] ECHO stress-685
+ stress-685
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-691
++
++A:\OSB\ROOT
++[@] ECHO stress-691
+ stress-691
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-697
++
++A:\OSB\ROOT
++[@] ECHO stress-697
+ stress-697
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-703
++
++A:\OSB\ROOT
++[@] ECHO stress-703
+ stress-703
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-709
++
++A:\OSB\ROOT
++[@] ECHO stress-709
+ stress-709
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-715
++
++A:\OSB\ROOT
++[@] ECHO stress-715
+ stress-715
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-721
++
++A:\OSB\ROOT
++[@] ECHO stress-721
+ stress-721
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-727
++
++A:\OSB\ROOT
++[@] ECHO stress-727
+ stress-727
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-733
++
++A:\OSB\ROOT
++[@] ECHO stress-733
+ stress-733
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-739
++
++A:\OSB\ROOT
++[@] ECHO stress-739
+ stress-739
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-745
++
++A:\OSB\ROOT
++[@] ECHO stress-745
+ stress-745
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-751
++
++A:\OSB\ROOT
++[@] ECHO stress-751
+ stress-751
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-757
++
++A:\OSB\ROOT
++[@] ECHO stress-757
+ stress-757
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-763
++
++A:\OSB\ROOT
++[@] ECHO stress-763
+ stress-763
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-769
++
++A:\OSB\ROOT
++[@] ECHO stress-769
+ stress-769
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-775
++
++A:\OSB\ROOT
++[@] ECHO stress-775
+ stress-775
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-781
++
++A:\OSB\ROOT
++[@] ECHO stress-781
+ stress-781
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-787
++
++A:\OSB\ROOT
++[@] ECHO stress-787
+ stress-787
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-793
++
++A:\OSB\ROOT
++[@] ECHO stress-793
+ stress-793
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-799
++
++A:\OSB\ROOT
++[@] ECHO stress-799
+ stress-799
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-805
++
++A:\OSB\ROOT
++[@] ECHO stress-805
+ stress-805
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-811
++
++A:\OSB\ROOT
++[@] ECHO stress-811
+ stress-811
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-817
++
++A:\OSB\ROOT
++[@] ECHO stress-817
+ stress-817
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-823
++
++A:\OSB\ROOT
++[@] ECHO stress-823
+ stress-823
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-829
++
++A:\OSB\ROOT
++[@] ECHO stress-829
+ stress-829
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-835
++
++A:\OSB\ROOT
++[@] ECHO stress-835
+ stress-835
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-841
++
++A:\OSB\ROOT
++[@] ECHO stress-841
+ stress-841
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-847
++
++A:\OSB\ROOT
++[@] ECHO stress-847
+ stress-847
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-853
++
++A:\OSB\ROOT
++[@] ECHO stress-853
+ stress-853
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-859
++
++A:\OSB\ROOT
++[@] ECHO stress-859
+ stress-859
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-865
++
++A:\OSB\ROOT
++[@] ECHO stress-865
+ stress-865
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-871
++
++A:\OSB\ROOT
++[@] ECHO stress-871
+ stress-871
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-877
++
++A:\OSB\ROOT
++[@] ECHO stress-877
+ stress-877
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-883
++
++A:\OSB\ROOT
++[@] ECHO stress-883
+ stress-883
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-889
++
++A:\OSB\ROOT
++[@] ECHO stress-889
+ stress-889
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-895
++
++A:\OSB\ROOT
++[@] ECHO stress-895
+ stress-895
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-901
++
++A:\OSB\ROOT
++[@] ECHO stress-901
+ stress-901
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-907
++
++A:\OSB\ROOT
++[@] ECHO stress-907
+ stress-907
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-913
++
++A:\OSB\ROOT
++[@] ECHO stress-913
+ stress-913
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-919
++
++A:\OSB\ROOT
++[@] ECHO stress-919
+ stress-919
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-925
++
++A:\OSB\ROOT
++[@] ECHO stress-925
+ stress-925
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-931
++
++A:\OSB\ROOT
++[@] ECHO stress-931
+ stress-931
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-937
++
++A:\OSB\ROOT
++[@] ECHO stress-937
+ stress-937
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-943
++
++A:\OSB\ROOT
++[@] ECHO stress-943
+ stress-943
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-949
++
++A:\OSB\ROOT
++[@] ECHO stress-949
+ stress-949
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-955
++
++A:\OSB\ROOT
++[@] ECHO stress-955
+ stress-955
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-961
++
++A:\OSB\ROOT
++[@] ECHO stress-961
+ stress-961
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-967
++
++A:\OSB\ROOT
++[@] ECHO stress-967
+ stress-967
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-973
++
++A:\OSB\ROOT
++[@] ECHO stress-973
+ stress-973
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-979
++
++A:\OSB\ROOT
++[@] ECHO stress-979
+ stress-979
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-985
++
++A:\OSB\ROOT
++[@] ECHO stress-985
+ stress-985
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-991
++
++A:\OSB\ROOT
++[@] ECHO stress-991
+ stress-991
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-997
++
++A:\OSB\ROOT
++[@] ECHO stress-997
+ stress-997
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1003
++
++A:\OSB\ROOT
++[@] ECHO stress-1003
+ stress-1003
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1009
++
++A:\OSB\ROOT
++[@] ECHO stress-1009
+ stress-1009
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1015
++
++A:\OSB\ROOT
++[@] ECHO stress-1015
+ stress-1015
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1021
++
++A:\OSB\ROOT
++[@] ECHO stress-1021
+ stress-1021
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1027
++
++A:\OSB\ROOT
++[@] ECHO stress-1027
+ stress-1027
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1033
++
++A:\OSB\ROOT
++[@] ECHO stress-1033
+ stress-1033
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1039
++
++A:\OSB\ROOT
++[@] ECHO stress-1039
+ stress-1039
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1045
++
++A:\OSB\ROOT
++[@] ECHO stress-1045
+ stress-1045
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1051
++
++A:\OSB\ROOT
++[@] ECHO stress-1051
+ stress-1051
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1057
++
++A:\OSB\ROOT
++[@] ECHO stress-1057
+ stress-1057
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1063
++
++A:\OSB\ROOT
++[@] ECHO stress-1063
+ stress-1063
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1069
++
++A:\OSB\ROOT
++[@] ECHO stress-1069
+ stress-1069
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1075
++
++A:\OSB\ROOT
++[@] ECHO stress-1075
+ stress-1075
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1081
++
++A:\OSB\ROOT
++[@] ECHO stress-1081
+ stress-1081
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1087
++
++A:\OSB\ROOT
++[@] ECHO stress-1087
+ stress-1087
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1093
++
++A:\OSB\ROOT
++[@] ECHO stress-1093
+ stress-1093
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1099
++
++A:\OSB\ROOT
++[@] ECHO stress-1099
+ stress-1099
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1105
++
++A:\OSB\ROOT
++[@] ECHO stress-1105
+ stress-1105
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1111
++
++A:\OSB\ROOT
++[@] ECHO stress-1111
+ stress-1111
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1117
++
++A:\OSB\ROOT
++[@] ECHO stress-1117
+ stress-1117
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1123
++
++A:\OSB\ROOT
++[@] ECHO stress-1123
+ stress-1123
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1129
++
++A:\OSB\ROOT
++[@] ECHO stress-1129
+ stress-1129
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1135
++
++A:\OSB\ROOT
++[@] ECHO stress-1135
+ stress-1135
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1141
++
++A:\OSB\ROOT
++[@] ECHO stress-1141
+ stress-1141
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1147
++
++A:\OSB\ROOT
++[@] ECHO stress-1147
+ stress-1147
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1153
++
++A:\OSB\ROOT
++[@] ECHO stress-1153
+ stress-1153
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1159
++
++A:\OSB\ROOT
++[@] ECHO stress-1159
+ stress-1159
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1165
++
++A:\OSB\ROOT
++[@] ECHO stress-1165
+ stress-1165
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1171
++
++A:\OSB\ROOT
++[@] ECHO stress-1171
+ stress-1171
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1177
++
++A:\OSB\ROOT
++[@] ECHO stress-1177
+ stress-1177
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1183
++
++A:\OSB\ROOT
++[@] ECHO stress-1183
+ stress-1183
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1189
++
++A:\OSB\ROOT
++[@] ECHO stress-1189
+ stress-1189
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1195
++
++A:\OSB\ROOT
++[@] ECHO stress-1195
+ stress-1195
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1201
++
++A:\OSB\ROOT
++[@] ECHO stress-1201
+ stress-1201
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1207
++
++A:\OSB\ROOT
++[@] ECHO stress-1207
+ stress-1207
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1213
++
++A:\OSB\ROOT
++[@] ECHO stress-1213
+ stress-1213
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1219
++
++A:\OSB\ROOT
++[@] ECHO stress-1219
+ stress-1219
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1225
++
++A:\OSB\ROOT
++[@] ECHO stress-1225
+ stress-1225
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1231
++
++A:\OSB\ROOT
++[@] ECHO stress-1231
+ stress-1231
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1237
++
++A:\OSB\ROOT
++[@] ECHO stress-1237
+ stress-1237
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1243
++
++A:\OSB\ROOT
++[@] ECHO stress-1243
+ stress-1243
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1249
++
++A:\OSB\ROOT
++[@] ECHO stress-1249
+ stress-1249
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1255
++
++A:\OSB\ROOT
++[@] ECHO stress-1255
+ stress-1255
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1261
++
++A:\OSB\ROOT
++[@] ECHO stress-1261
+ stress-1261
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1267
++
++A:\OSB\ROOT
++[@] ECHO stress-1267
+ stress-1267
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1273
++
++A:\OSB\ROOT
++[@] ECHO stress-1273
+ stress-1273
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1279
++
++A:\OSB\ROOT
++[@] ECHO stress-1279
+ stress-1279
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1285
++
++A:\OSB\ROOT
++[@] ECHO stress-1285
+ stress-1285
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1291
++
++A:\OSB\ROOT
++[@] ECHO stress-1291
+ stress-1291
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1297
++
++A:\OSB\ROOT
++[@] ECHO stress-1297
+ stress-1297
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1303
++
++A:\OSB\ROOT
++[@] ECHO stress-1303
+ stress-1303
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1309
++
++A:\OSB\ROOT
++[@] ECHO stress-1309
+ stress-1309
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1315
++
++A:\OSB\ROOT
++[@] ECHO stress-1315
+ stress-1315
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1321
++
++A:\OSB\ROOT
++[@] ECHO stress-1321
+ stress-1321
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1327
++
++A:\OSB\ROOT
++[@] ECHO stress-1327
+ stress-1327
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1333
++
++A:\OSB\ROOT
++[@] ECHO stress-1333
+ stress-1333
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1339
++
++A:\OSB\ROOT
++[@] ECHO stress-1339
+ stress-1339
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1345
++
++A:\OSB\ROOT
++[@] ECHO stress-1345
+ stress-1345
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1351
++
++A:\OSB\ROOT
++[@] ECHO stress-1351
+ stress-1351
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1357
++
++A:\OSB\ROOT
++[@] ECHO stress-1357
+ stress-1357
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1363
++
++A:\OSB\ROOT
++[@] ECHO stress-1363
+ stress-1363
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1369
++
++A:\OSB\ROOT
++[@] ECHO stress-1369
+ stress-1369
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1375
++
++A:\OSB\ROOT
++[@] ECHO stress-1375
+ stress-1375
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1381
++
++A:\OSB\ROOT
++[@] ECHO stress-1381
+ stress-1381
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1387
++
++A:\OSB\ROOT
++[@] ECHO stress-1387
+ stress-1387
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1393
++
++A:\OSB\ROOT
++[@] ECHO stress-1393
+ stress-1393
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1399
++
++A:\OSB\ROOT
++[@] ECHO stress-1399
+ stress-1399
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1405
++
++A:\OSB\ROOT
++[@] ECHO stress-1405
+ stress-1405
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1411
++
++A:\OSB\ROOT
++[@] ECHO stress-1411
+ stress-1411
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1417
++
++A:\OSB\ROOT
++[@] ECHO stress-1417
+ stress-1417
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1423
++
++A:\OSB\ROOT
++[@] ECHO stress-1423
+ stress-1423
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1429
++
++A:\OSB\ROOT
++[@] ECHO stress-1429
+ stress-1429
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1435
++
++A:\OSB\ROOT
++[@] ECHO stress-1435
+ stress-1435
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1441
++
++A:\OSB\ROOT
++[@] ECHO stress-1441
+ stress-1441
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1447
++
++A:\OSB\ROOT
++[@] ECHO stress-1447
+ stress-1447
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1453
++
++A:\OSB\ROOT
++[@] ECHO stress-1453
+ stress-1453
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1459
++
++A:\OSB\ROOT
++[@] ECHO stress-1459
+ stress-1459
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1465
++
++A:\OSB\ROOT
++[@] ECHO stress-1465
+ stress-1465
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1471
++
++A:\OSB\ROOT
++[@] ECHO stress-1471
+ stress-1471
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1477
++
++A:\OSB\ROOT
++[@] ECHO stress-1477
+ stress-1477
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1483
++
++A:\OSB\ROOT
++[@] ECHO stress-1483
+ stress-1483
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1489
++
++A:\OSB\ROOT
++[@] ECHO stress-1489
+ stress-1489
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1495
++
++A:\OSB\ROOT
++[@] ECHO stress-1495
+ stress-1495
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1501
++
++A:\OSB\ROOT
++[@] ECHO stress-1501
+ stress-1501
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1507
++
++A:\OSB\ROOT
++[@] ECHO stress-1507
+ stress-1507
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1513
++
++A:\OSB\ROOT
++[@] ECHO stress-1513
+ stress-1513
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1519
++
++A:\OSB\ROOT
++[@] ECHO stress-1519
+ stress-1519
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1525
++
++A:\OSB\ROOT
++[@] ECHO stress-1525
+ stress-1525
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1531
++
++A:\OSB\ROOT
++[@] ECHO stress-1531
+ stress-1531
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1537
++
++A:\OSB\ROOT
++[@] ECHO stress-1537
+ stress-1537
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1543
++
++A:\OSB\ROOT
++[@] ECHO stress-1543
+ stress-1543
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1549
++
++A:\OSB\ROOT
++[@] ECHO stress-1549
+ stress-1549
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1555
++
++A:\OSB\ROOT
++[@] ECHO stress-1555
+ stress-1555
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1561
++
++A:\OSB\ROOT
++[@] ECHO stress-1561
+ stress-1561
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1567
++
++A:\OSB\ROOT
++[@] ECHO stress-1567
+ stress-1567
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1573
++
++A:\OSB\ROOT
++[@] ECHO stress-1573
+ stress-1573
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1579
++
++A:\OSB\ROOT
++[@] ECHO stress-1579
+ stress-1579
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1585
++
++A:\OSB\ROOT
++[@] ECHO stress-1585
+ stress-1585
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1591
++
++A:\OSB\ROOT
++[@] ECHO stress-1591
+ stress-1591
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1597
++
++A:\OSB\ROOT
++[@] ECHO stress-1597
+ stress-1597
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1603
++
++A:\OSB\ROOT
++[@] ECHO stress-1603
+ stress-1603
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1609
++
++A:\OSB\ROOT
++[@] ECHO stress-1609
+ stress-1609
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1615
++
++A:\OSB\ROOT
++[@] ECHO stress-1615
+ stress-1615
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1621
++
++A:\OSB\ROOT
++[@] ECHO stress-1621
+ stress-1621
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1627
++
++A:\OSB\ROOT
++[@] ECHO stress-1627
+ stress-1627
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1633
++
++A:\OSB\ROOT
++[@] ECHO stress-1633
+ stress-1633
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1639
++
++A:\OSB\ROOT
++[@] ECHO stress-1639
+ stress-1639
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1645
++
++A:\OSB\ROOT
++[@] ECHO stress-1645
+ stress-1645
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1651
++
++A:\OSB\ROOT
++[@] ECHO stress-1651
+ stress-1651
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1657
++
++A:\OSB\ROOT
++[@] ECHO stress-1657
+ stress-1657
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1663
++
++A:\OSB\ROOT
++[@] ECHO stress-1663
+ stress-1663
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1669
++
++A:\OSB\ROOT
++[@] ECHO stress-1669
+ stress-1669
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1675
++
++A:\OSB\ROOT
++[@] ECHO stress-1675
+ stress-1675
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1681
++
++A:\OSB\ROOT
++[@] ECHO stress-1681
+ stress-1681
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1687
++
++A:\OSB\ROOT
++[@] ECHO stress-1687
+ stress-1687
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1693
++
++A:\OSB\ROOT
++[@] ECHO stress-1693
+ stress-1693
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1699
++
++A:\OSB\ROOT
++[@] ECHO stress-1699
+ stress-1699
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1705
++
++A:\OSB\ROOT
++[@] ECHO stress-1705
+ stress-1705
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1711
++
++A:\OSB\ROOT
++[@] ECHO stress-1711
+ stress-1711
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1717
++
++A:\OSB\ROOT
++[@] ECHO stress-1717
+ stress-1717
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1723
++
++A:\OSB\ROOT
++[@] ECHO stress-1723
+ stress-1723
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1729
++
++A:\OSB\ROOT
++[@] ECHO stress-1729
+ stress-1729
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1735
++
++A:\OSB\ROOT
++[@] ECHO stress-1735
+ stress-1735
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1741
++
++A:\OSB\ROOT
++[@] ECHO stress-1741
+ stress-1741
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1747
++
++A:\OSB\ROOT
++[@] ECHO stress-1747
+ stress-1747
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1753
++
++A:\OSB\ROOT
++[@] ECHO stress-1753
+ stress-1753
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1759
++
++A:\OSB\ROOT
++[@] ECHO stress-1759
+ stress-1759
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1765
++
++A:\OSB\ROOT
++[@] ECHO stress-1765
+ stress-1765
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1771
++
++A:\OSB\ROOT
++[@] ECHO stress-1771
+ stress-1771
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1777
++
++A:\OSB\ROOT
++[@] ECHO stress-1777
+ stress-1777
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1783
++
++A:\OSB\ROOT
++[@] ECHO stress-1783
+ stress-1783
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1789
++
++A:\OSB\ROOT
++[@] ECHO stress-1789
+ stress-1789
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1795
++
++A:\OSB\ROOT
++[@] ECHO stress-1795
+ stress-1795
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1801
++
++A:\OSB\ROOT
++[@] ECHO stress-1801
+ stress-1801
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1807
++
++A:\OSB\ROOT
++[@] ECHO stress-1807
+ stress-1807
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1813
++
++A:\OSB\ROOT
++[@] ECHO stress-1813
+ stress-1813
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1819
++
++A:\OSB\ROOT
++[@] ECHO stress-1819
+ stress-1819
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1825
++
++A:\OSB\ROOT
++[@] ECHO stress-1825
+ stress-1825
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1831
++
++A:\OSB\ROOT
++[@] ECHO stress-1831
+ stress-1831
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1837
++
++A:\OSB\ROOT
++[@] ECHO stress-1837
+ stress-1837
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1843
++
++A:\OSB\ROOT
++[@] ECHO stress-1843
+ stress-1843
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1849
++
++A:\OSB\ROOT
++[@] ECHO stress-1849
+ stress-1849
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1855
++
++A:\OSB\ROOT
++[@] ECHO stress-1855
+ stress-1855
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1861
++
++A:\OSB\ROOT
++[@] ECHO stress-1861
+ stress-1861
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1867
++
++A:\OSB\ROOT
++[@] ECHO stress-1867
+ stress-1867
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1873
++
++A:\OSB\ROOT
++[@] ECHO stress-1873
+ stress-1873
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1879
++
++A:\OSB\ROOT
++[@] ECHO stress-1879
+ stress-1879
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1885
++
++A:\OSB\ROOT
++[@] ECHO stress-1885
+ stress-1885
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1891
++
++A:\OSB\ROOT
++[@] ECHO stress-1891
+ stress-1891
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1897
++
++A:\OSB\ROOT
++[@] ECHO stress-1897
+ stress-1897
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1903
++
++A:\OSB\ROOT
++[@] ECHO stress-1903
+ stress-1903
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1909
++
++A:\OSB\ROOT
++[@] ECHO stress-1909
+ stress-1909
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1915
++
++A:\OSB\ROOT
++[@] ECHO stress-1915
+ stress-1915
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1921
++
++A:\OSB\ROOT
++[@] ECHO stress-1921
+ stress-1921
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1927
++
++A:\OSB\ROOT
++[@] ECHO stress-1927
+ stress-1927
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1933
++
++A:\OSB\ROOT
++[@] ECHO stress-1933
+ stress-1933
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1939
++
++A:\OSB\ROOT
++[@] ECHO stress-1939
+ stress-1939
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1945
++
++A:\OSB\ROOT
++[@] ECHO stress-1945
+ stress-1945
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1951
++
++A:\OSB\ROOT
++[@] ECHO stress-1951
+ stress-1951
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1957
++
++A:\OSB\ROOT
++[@] ECHO stress-1957
+ stress-1957
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1963
++
++A:\OSB\ROOT
++[@] ECHO stress-1963
+ stress-1963
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1969
++
++A:\OSB\ROOT
++[@] ECHO stress-1969
+ stress-1969
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1975
++
++A:\OSB\ROOT
++[@] ECHO stress-1975
+ stress-1975
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1981
++
++A:\OSB\ROOT
++[@] ECHO stress-1981
+ stress-1981
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1987
++
++A:\OSB\ROOT
++[@] ECHO stress-1987
+ stress-1987
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1993
++
++A:\OSB\ROOT
++[@] ECHO stress-1993
+ stress-1993
+-[@]DATE
++
++A:\OSB\ROOT
++[@] DATE
+ <DATE>
+-[@]TIME
++
++A:\OSB\ROOT
++[@] TIME
+ Uptime: <N> s (<T> ticks)
+-[@]WHOAMI
++
++A:\OSB\ROOT
++[@] WHOAMI
+ root
+-[@]TICKS
++
++A:\OSB\ROOT
++[@] TICKS
+ Ticks: <T>
+-[@]VER /O
+-RD 08:122
+-RD 08:000
++
++A:\OSB\ROOT
++[@] VER /O
+ Kernel: 0.1.0
+-[@]ECHO stress-1999
++
++A:\OSB\ROOT
++[@] ECHO stress-1999
+ stress-1999
+-[@]
++
++A:\OSB\ROOT
++[@] 

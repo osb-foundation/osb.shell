@@ -1,0 +1,12 @@
+--- /dev/fd/63	2026-12-01 23:15:26.078544488 -0300
++++ /dev/fd/62	2026-12-01 23:15:26.078544488 -0300
+@@ -1,4 +1,6 @@
+-login: root
++login:root
+ 
+-[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa [@]aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 
+-[@]
++A:\OSB\ROOT
++[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa[@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa [@] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaZZaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 
++A:\OSB\ROOT
++[@] Boot program exited. Halting.
