@@ -116,7 +116,7 @@ namespace Osb.Tests
             Check(initialLimit >= 0, "Initial MEMGROW limit query");
 
             int growResult = Syscall.MemGrow(512);
-            Check(growResult == 0, "Syscall.MemGrow(512) success");
+            Check(growResult > 0, "Syscall.MemGrow(512) success returns baseVA");
 
             int newLimit = Syscall.MemGrow(0);
             Check(newLimit >= 512, "MEMGROW limit increased");

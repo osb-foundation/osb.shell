@@ -22,14 +22,16 @@ namespace Osb.Tests
 
             // Request 512 frames (2 MiB)
             int result = Syscall.MemGrow(512);
-            if (result != 0)
+            if (result <= 0)
             {
                 Syscall.PrintString("TMEMCGROW: Alloc 512 failed, code=");
                 PrintInt(result);
                 Syscall.PrintString("\r\n");
                 Syscall.Exit(1);
             }
-            Syscall.PrintString("TMEMCGROW: Alloc 512 ok\r\n");
+            Syscall.PrintString("TMEMCGROW: Alloc 512 ok, baseVA=");
+            PrintInt(result);
+            Syscall.PrintString("\r\n");
 
             // Verify new limit
             int newLimit = Syscall.MemGrow(0);
@@ -46,14 +48,16 @@ namespace Osb.Tests
 
             // Request another 512 frames
             result = Syscall.MemGrow(512);
-            if (result != 0)
+            if (result <= 0)
             {
                 Syscall.PrintString("TMEMCGROW: Alloc 512 again failed, code=");
                 PrintInt(result);
                 Syscall.PrintString("\r\n");
                 Syscall.Exit(1);
             }
-            Syscall.PrintString("TMEMCGROW: Alloc 512 again ok\r\n");
+            Syscall.PrintString("TMEMCGROW: Alloc 512 again ok, baseVA=");
+            PrintInt(result);
+            Syscall.PrintString("\r\n");
 
             // Test EINVAL: not multiple of 512
             result = Syscall.MemGrow(100);
