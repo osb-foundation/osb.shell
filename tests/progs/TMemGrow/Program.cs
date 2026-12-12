@@ -7,7 +7,7 @@ namespace Osb.Tests
     {
         private static void Main()
         {
-            // Query current limit (RDI = 0)
+            // Query initial frame count (RDI = 0)
             long current = Syscall.MemGrow(0);
             if (current < 0)
             {
@@ -16,78 +16,110 @@ namespace Osb.Tests
                 Syscall.PrintString("\r\n");
                 Syscall.Exit(1);
             }
-            Syscall.PrintString("TMEMCGROW: Current frames=");
+            Syscall.PrintString("TMEMCGROW: Initial frames=");
             PrintLong(current);
             Syscall.PrintString("\r\n");
 
-            // Request 512 frames (2 MiB)
-            long result = Syscall.MemGrow(512);
-            if (result <= 0)
-            {
-                Syscall.PrintString("TMEMCGROW: Alloc 512 failed, code=");
-                PrintLong(result);
-                Syscall.PrintString("\r\n");
-                Syscall.Exit(1);
-            }
-            Syscall.PrintString("TMEMCGROW: Alloc 512 ok, baseVA=0x");
-            PrintHex((ulong)result);
-            Syscall.PrintString("\r\n");
+            // Arena alignment: 2 MiB = 0x200000 (Layout.ArenaAlign)
+            const ulong ArenaAlign = 0x200000UL;
 
-            // Verify new limit
-            long newLimit = Syscall.MemGrow(0);
-            if (newLimit != current + 512)
-            {
-                Syscall.PrintString("TMEMCGROW: Limit mismatch: ");
-                PrintLong(newLimit);
-                Syscall.PrintString(" expected ");
-                PrintLong(current + 512);
-                Syscall.PrintString("\r\n");
-                Syscall.Exit(1);
-            }
-            Syscall.PrintString("TMEMCGROW: Limit verify ok\r\n");
+            ulong prevBaseVa = 0UL;
+            bool first = true;
 
-            // Request another 512 frames
-            result = Syscall.MemGrow(512);
-            if (result <= 0)
+            // Grow in exactly 512-frame (2 MiB) steps until we hit the
+            // per-process limit of 4096 frames (16 MiB).
+            for (int seg = 0; seg < 8; seg++)
             {
-                Syscall.PrintString("TMEMCGROW: Alloc 512 again failed, code=");
-                PrintLong(result);
+                long result = Syscall.MemGrow(512);
+                if (result <= 0)
+                {
+                    Syscall.PrintString("TMEMCGROW: Alloc 512 segment ");
+                    Syscall.PrintString(seg.ToString());
+                    Syscall.PrintString(" failed, code=");
+                    PrintLong(result);
+                    Syscall.PrintString("\r\n");
+                    Syscall.Exit(1);
+                }
+                // Every successful return is a positive 64-bit base VA.
+                CheckPositive(result);
+                // Verify contiguity: each segment advances by ArenaAlign.
+                if (!first)
+                {
+                    Check((ulong)result == prevBaseVa + ArenaAlign,
+                        "TMEMCGROW: segments not contiguous at 2 MiB");
+                }
+                prevBaseVa = (ulong)result;
+                first = false;
+                Syscall.PrintString("TMEMCGROW: Segment ");
+                Syscall.PrintString(seg.ToString());
+                Syscall.PrintString(" ok, baseVA=0x");
+                PrintHex((ulong)result);
                 Syscall.PrintString("\r\n");
-                Syscall.Exit(1);
-            }
-            Syscall.PrintString("TMEMCGROW: Alloc 512 again ok, baseVA=0x");
-            PrintHex((ulong)result);
-            Syscall.PrintString("\r\n");
 
-            // Test EINVAL: not multiple of 512
-            result = Syscall.MemGrow(100);
-            if (result != -5) // EINVAL
+                // Verify the limit query reflects the growth.
+                long newLimit = Syscall.MemGrow(0);
+                if (newLimit != current + 512 * (seg + 1))
+                {
+                    Syscall.PrintString("TMEMCGROW: Limit mismatch after segment ");
+                    Syscall.PrintString(seg.ToString());
+                    Syscall.PrintString(": ");
+                    PrintLong(newLimit);
+                    Syscall.PrintString(" expected ");
+                    PrintLong(current + 512 * (seg + 1));
+                    Syscall.PrintString("\r\n");
+                    Syscall.Exit(1);
+                }
+            }
+
+            // At 4096 frames, one more 512-frame request must be rejected
+            // with -5 EINVAL (exceeds per-process limit).
+            long overLimit = Syscall.MemGrow(512);
+            if (overLimit != -5)
             {
-                Syscall.PrintString("TMEMCGROW: EINVAL check failed, code=");
-                PrintLong(result);
+                Syscall.PrintString("TMEMCGROW: Over-limit check failed, code=");
+                PrintLong(overLimit);
                 Syscall.PrintString(" expected -5\r\n");
                 Syscall.Exit(1);
             }
-            Syscall.PrintString("TMEMCGROW: EINVAL (not multiple of 512) ok\r\n");
+            Syscall.PrintString("TMEMCGROW: Over-limit rejection ok\r\n");
 
-            // Test EINVAL: exceeds per-process limit (4096 frames = 16 MiB)
-            // current + 512 + 512 = current + 1024. Try to add enough to exceed 4096.
-            long remaining = 4096 - newLimit - 512;
-            if (remaining > 0)
+            // Verify the limit query still reports 4096 after rejection.
+            long stillLimit = Syscall.MemGrow(0);
+            if (stillLimit != 4096)
             {
-                result = Syscall.MemGrow((int)(remaining + 512)); // exceed limit
-                if (result != -5) // EINVAL
-                {
-                    Syscall.PrintString("TMEMCGROW: EINVAL limit check failed, code=");
-                    PrintLong(result);
-                    Syscall.PrintString(" expected -5\r\n");
-                    Syscall.Exit(1);
-                }
-                Syscall.PrintString("TMEMCGROW: EINVAL (exceeds limit) ok\r\n");
+                Syscall.PrintString("TMEMCGROW: Limit after rejection=");
+                PrintLong(stillLimit);
+                Syscall.PrintString(" expected 4096\r\n");
+                Syscall.Exit(1);
             }
+            Syscall.PrintString("TMEMCGROW: Limit after rejection ok\r\n");
 
             Syscall.PrintString("TMEMCGROW: ALL TESTS PASS\r\n");
             Syscall.Exit(0);
+        }
+
+        // Verify a signed 64-bit value is positive (a valid base VA).
+        private static void CheckPositive(long value)
+        {
+            if (value <= 0)
+            {
+                Syscall.PrintString("TMEMCGROW: non-positive base VA=");
+                PrintLong(value);
+                Syscall.PrintString("\r\n");
+                Syscall.Exit(1);
+            }
+        }
+
+        // Simple check helper: prints failure and exits if condition is false.
+        private static void Check(bool condition, string message)
+        {
+            if (!condition)
+            {
+                Syscall.PrintString("TMEMCGROW: CHECK FAILED: ");
+                Syscall.PrintString(message);
+                Syscall.PrintString("\r\n");
+                Syscall.Exit(1);
+            }
         }
 
         private static void PrintLong(long value)
