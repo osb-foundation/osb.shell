@@ -34,10 +34,13 @@ namespace Osb.Tests
         public static void Main()
         {
             // Initialize TLS heap for NativeAOT
-            // Heap placed above the user stack ([0x207C000, 0x2080000)) and above
-            // all TLS slots ([0x2100000, 0x2108000)), at UserTlsEnd.
-            const ulong HeapBase = 0x2108000;
-            const ulong HeapLimit = 0x2200000;
+            // Heap placed at UserTlsReservationEnd (0x2180000), just above all
+            // TLS slots ([0x2100000, 0x2108000)), at HeapBase.
+            // HeapLimit = UserTlsHeapEnd (0x21FFFF0, exclusive). The final
+            // 16 bytes [0x21FFFF0, 0x2200000) are the Key Event Slot and must
+            // not be included in the heap.
+            const ulong HeapBase = 0x2180000UL;
+            const ulong HeapLimit = 0x21FFFF0UL;
             osb_tls_set_alloc(HeapBase);
             osb_tls_set_limit(HeapLimit);
 
@@ -112,13 +115,13 @@ namespace Osb.Tests
 
             using var provider = new OsbMemoryProvider(baseAddr, regionSize, 0);
 
-            int initialLimit = Syscall.MemGrow(0);
+            long initialLimit = Syscall.MemGrow(0);
             Check(initialLimit >= 0, "Initial MEMGROW limit query");
 
-            int growResult = Syscall.MemGrow(512);
-            Check(growResult == 0, "Syscall.MemGrow(512) success");
+            long growResult = Syscall.MemGrow(512);
+            Check(growResult > 0, "Syscall.MemGrow(512) success returns baseVA");
 
-            int newLimit = Syscall.MemGrow(0);
+            long newLimit = Syscall.MemGrow(0);
             Check(newLimit >= 512, "MEMGROW limit increased");
         }
 
