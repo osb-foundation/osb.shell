@@ -112,13 +112,13 @@ namespace Osb.Tests
 
             using var provider = new OsbMemoryProvider(baseAddr, regionSize, 0);
 
-            int initialLimit = Syscall.MemGrow(0);
+            long initialLimit = Syscall.MemGrow(0);
             Check(initialLimit >= 0, "Initial MEMGROW limit query");
 
-            int growResult = Syscall.MemGrow(512);
+            long growResult = Syscall.MemGrow(512);
             Check(growResult > 0, "Syscall.MemGrow(512) success returns baseVA");
 
-            int newLimit = Syscall.MemGrow(0);
+            long newLimit = Syscall.MemGrow(0);
             Check(newLimit >= 512, "MEMGROW limit increased");
         }
 
